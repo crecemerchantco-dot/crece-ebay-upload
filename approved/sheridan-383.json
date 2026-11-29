@@ -1,0 +1,103 @@
+{
+  "inventory_id": "MW-2026-383",
+  "price_disclosed": "12.95",
+  "scheduled_eastern": "2026-12-02T07:00:00-05:00",
+  "publication_label": "Wednesday, December 2, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "I approve of this and approve the shipping for Facebook",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-383",
+    "product": {
+      "title": "Vintage Sheridan Silverplate Pedestal Creamer Gadroon Band Scroll Handle",
+      "description": "<div><h2>Silverplate Pedestal Creamer</h2><p>The raised gadroon band and curled handle give this small pedestal creamer a classic tea-service look.</p><p>Vintage silver-plated pedestal creamer attributed to Sheridan Silver Co. The underside has a crown, script S, and shield above SILVER PLATED.</p><h3>Condition</h3><p>Heavy tarnish and spotting, surface scratches, interior discoloration, and possible plate wear. See photos for details.</p><h3>Details</h3><p>Approximately 5 inches across including the handle, 3\u20133\u00bd inches across the top, and 3 inches tall. Weighs 4.9 oz unpacked.</p><h3>Included</h3><p>One creamer.</p><h3>Packing &amp; Shipping</h3><p>Padded in a rigid box with clearance around the handle and spout. Buyer-paid calculated USPS Ground Advantage. 30-day buyer-paid returns.</p></div>",
+      "categories": {
+        "primaryCategoryId": "163055"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Heavy tarnish and spotting, surface scratches, interior discoloration, and possible plate wear."
+      },
+      "aspects": [
+        {
+          "name": "Composition",
+          "values": [
+            "Silverplate"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/asMAAeSwCuRrC5UT/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/nTQAAeSwuRxrC5UU/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/-~MAAeSw1-NrC5UV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Z7kAAeSwzdprC5UW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ngwAAeSwScprC5UX/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/a5MAAeSwV0hrC5UY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/cWMAAeSwIf1rC5UZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ac4AAeSwZndrC5Ub/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/~AwAAeSwh7RrC5Uc/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-383",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "12.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-02T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 9,
+            "width": 8,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "37f7f791d942ef28fb9754ac7df07789"
+  },
+  "payload_sha256": "2ed67706e2706aad491e5108905134703eb1521d2c3d5327a16c7d34003a1422"
+}
