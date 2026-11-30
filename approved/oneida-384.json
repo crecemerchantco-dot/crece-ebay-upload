@@ -1,0 +1,102 @@
+{
+  "inventory_id": "MW-2026-384",
+  "price_disclosed": "12.95",
+  "scheduled_eastern": "2026-12-03T07:00:00-05:00",
+  "publication_label": "Thursday, December 3, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "Owner set $12.95 eBay and $12 Facebook with buyer-paid shipping, retaining the requested Thursday eBay start.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-384",
+    "product": {
+      "title": "Vintage Oneida Ltd Silverplate Fluted Open Sugar Bowl Double Scroll Handles",
+      "description": "<div><h2>Oneida Ltd Fluted Open Sugar Bowl</h2><p>The fluted body and paired scroll handles give this small Oneida sugar bowl the look of a classic tea-service piece.</p><p>Stamped ONEIDA LTD underneath.</p><h3>Condition</h3><p>Heavy mottled tarnish, spotting, scratches, interior discoloration and possible plating wear. See photos.</p><h3>Details</h3><p>5\u00bd inches handle to handle, 3 inches across the rim and 2 inches tall. Weighs 4.5 oz unpacked.</p><h3>Included</h3><p>One sugar bowl. No lid included.</p><h3>Packing &amp; Shipping</h3><p>Padded in a rigid box with both handles protected. Buyer-paid calculated USPS Ground Advantage. 30-day buyer-paid returns.</p></div>",
+      "categories": {
+        "primaryCategoryId": "163055"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Heavy mottled tarnish, spotting, scratches, interior discoloration and possible plating wear."
+      },
+      "aspects": [
+        {
+          "name": "Composition",
+          "values": [
+            "Silverplate"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/sk0AAeSwAItrDMO2/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/J4oAAeSw9mxrDMO3/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/KlMAAeSwRzZrDMO4/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rrgAAeSwIf1rDMO5/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/slYAAeSwAItrDMO6/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/slgAAeSwAItrDMO6/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/sZwAAeSw4aFrDMO7/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/qRYAAeSwV0hrDMO8/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-384",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "12.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 7,
+            "height": 6
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "129fa721094d79b05d326aba9adc843b"
+  },
+  "payload_sha256": "34ce89bee21c2fc0660cacc4e117435a73debf54a6c8b8765675de034e056597"
+}
