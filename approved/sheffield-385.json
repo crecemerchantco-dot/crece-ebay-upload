@@ -1,0 +1,101 @@
+{
+  "inventory_id": "MW-2026-385",
+  "price_disclosed": "14.95",
+  "scheduled_eastern": "2026-12-04T07:00:00-05:00",
+  "publication_label": "Friday, December 4, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "Yeah, that looks good. Go ahead and list them both.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-385",
+    "product": {
+      "title": "PS Co Sheffield 3102 Silverplate Open Sugar Bowl Double Handle Poole",
+      "description": "<div><h2>PS Co Sheffield 3102 Sugar Bowl</h2><p>The squared handles and ringed base give this vintage silverplate sugar bowl a distinctive silhouette.</p><p>Stamped PS Co / SHEFFIELD / 3102 beneath a crown. Attributed to Poole Silver Co.</p><h3>Condition</h3><p>Heavy mottled tarnish, scratches, interior spotting and possible plating wear. See photos.</p><h3>Details</h3><p>5\u00bd inches handle to handle, 3\u00be inches across the base, 2\u00bd inches across the top and 3\u00bc inches tall. Weighs 8.8 oz unpacked.</p><h3>Included</h3><p>One open sugar bowl.</p><h3>Packing &amp; Shipping</h3><p>Padded in a rigid box. Buyer-paid calculated USPS Ground Advantage. 30-day buyer-paid returns.</p></div>",
+      "categories": {
+        "primaryCategoryId": "163055"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Heavy mottled tarnish, scratches, interior spotting and possible plating wear."
+      },
+      "aspects": [
+        {
+          "name": "Composition",
+          "values": [
+            "Silverplate"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/kg0AAeSw8SdrDMXi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/kL0AAeSwZ85rDMXj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/NIMAAeSwO1trDMXk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/uC0AAeSwjjRrDMXl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/t38AAeSw2b9rDMXm/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/MmgAAeSwyKBrDMXn/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/raEAAeSwWRprDMXo/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-385",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "14.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-04T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 8,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "965a4286ba62a1bb3017bcbd25c4d326"
+  },
+  "payload_sha256": "2b723af6116262d6708ef7d597946271a1f0e6c7a5503bbdef748badf9cc7fdd"
+}
