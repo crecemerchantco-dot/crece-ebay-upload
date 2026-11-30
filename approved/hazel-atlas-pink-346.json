@@ -1,0 +1,115 @@
+{
+  "inventory_id": "MW-2026-346",
+  "price_disclosed": "22.95",
+  "scheduled_eastern": "2026-11-30T07:00:00-05:00",
+  "publication_label": "Monday, November 30, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "Okay, go ahead and list these both.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-346",
+    "product": {
+      "title": "Vintage Hazel Atlas Ovide Platonite Pink Black Ombre Creamer Sugar Set",
+      "description": "<div><p>Smoky black rims fade through blush pink into white on this footed Hazel-Atlas cream and sugar set.</p><p>One Platonite milk glass creamer and one open sugar bowl. The creamer has visible finish scuffs and small spots of paint loss. See photos.</p><p>Creamer: 4 \u00d7 3\u215b \u00d7 4\u215b inches. Sugar bowl: 4\u00bd \u00d7 3\u00bc \u00d7 3\u00be inches. Combined unpacked weight: 1 lb.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262366"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Visible finish scuffs and small spots of paint loss on the creamer."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Hazel-Atlas"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Creamer & Sugar Set"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ZoUAAeSwcQxrDNLC/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/58gAAeSwsX9rDNLD/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/5OQAAeSwgZJrDNLE/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/79sAAeSwK3prDNLF/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/bOIAAeSwJeJrDNLG/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/7d4AAeSwIf1rDNLH/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/buwAAeSwhl9rDNLI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/bfUAAeSw1-NrDNLJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/8qkAAeSw5dtrDNLK/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-346",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "22.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-11-30T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 9,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "d1f4216b12d6b6d8d5b66f7a1da84606"
+  },
+  "payload_sha256": "1428efcbdf76082e2690af9b2a96bfbc839fef7122a483c923030278ce052d32"
+}
