@@ -1,0 +1,101 @@
+{
+  "inventory_id": "MW-2026-386",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-05T07:00:00-05:00",
+  "publication_label": "Saturday, December 5, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "Okay, this is approved to be listed on eBay for this coming Saturday and immediately on Facebook.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-386",
+    "product": {
+      "title": "Wm A Rogers New York 727 Quadruple Silverplate Floral Footed Spooner",
+      "description": "<div><h2>Wm. A. Rogers No. 727</h2><p>Engraved flowers and raised leaf details on the handles give this footed Rogers piece an ornate silhouette.</p><p>Marked Wm. A. Rogers, New York, Quadruple Plate, with horseshoe R and number 727. Likely a spooner.</p><h3>Condition</h3><p>Heavy tarnish, spotting, scratches, interior discoloration and possible plating wear.</p><h3>Details</h3><p>6 inches handle to handle, 3\u215b inches across the base, 2\u00be inches across the top and 5\u00bd inches tall. Weighs 13.8 oz unpacked.</p><h3>Included</h3><p>One vessel.</p><h3>Packing &amp; Shipping</h3><p>Padded in a rigid carton with both handles protected. Buyer-paid calculated USPS Ground Advantage. 30-day buyer-paid returns.</p></div>",
+      "categories": {
+        "primaryCategoryId": "163055"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Heavy tarnish, spotting, scratches, interior discoloration and possible plating wear."
+      },
+      "aspects": [
+        {
+          "name": "Composition",
+          "values": [
+            "Silverplate"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/xO0AAeSwv6prDMn4/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/P84AAeSwRzZrDMn5/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/wcoAAeSw5iprDMn6/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/yTIAAeSwH6FrDMn7/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/u3wAAeSw~9lrDMn9/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/NYsAAeSwrGxrDMn-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/x4kAAeSwtYprDMn~/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-386",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-05T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 11,
+            "width": 9,
+            "height": 10
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "ea75aef308c92d682847a9cd5b2e01a0"
+  },
+  "payload_sha256": "c4f2e11f5d05bd60959b25393f74bdf56158b7f55a28f6af14fca492ed054908"
+}
