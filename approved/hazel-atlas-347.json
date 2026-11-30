@@ -1,0 +1,115 @@
+{
+  "inventory_id": "MW-2026-347",
+  "price_disclosed": "21.95",
+  "scheduled_eastern": "2026-12-06T07:00:00-05:00",
+  "publication_label": "Sunday, December 6, 2026 at 7 a.m. Eastern",
+  "owner_instruction": "Go ahead and list it as is.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-347",
+    "product": {
+      "title": "Vintage Hazel Atlas Ovide Platonite Yellow Black Ombre Creamer Sugar Set",
+      "description": "<div><p>Smoky black rims fade through butter yellow into white on this footed Hazel-Atlas cream and sugar set.</p><p>Includes one Platonite milk glass creamer and one open sugar bowl. There is a finish blemish on the sugar bowl foot and scattered small finish marks. See photos.</p><p>Sugar bowl: 4\u00bd \u00d7 3\u00bc \u00d7 3\u00bd inches. Creamer: 4\u00bc \u00d7 3\u215b \u00d7 4 inches. Combined unpacked weight: 1 lb 1 oz.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262366"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Finish blemish on sugar bowl foot and scattered small finish marks."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Hazel-Atlas"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Creamer & Sugar Set"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/39gAAeSwCuRrDNC9/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/UusAAeSwYoJrDNC-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/3~AAAeSwZndrDNC~/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/YvAAAeSwRzZrDNDA/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/Yv4AAeSwRzZrDNDB/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ZBkAAeSwzy1rDNDC/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/aK0AAeSw1YZrDNDE/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/4GAAAeSwCuRrDNDF/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/Z7gAAeSwWZ9rDNDG/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-347",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "21.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-06T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 9,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "eaecc56b3a826ecc264007ad0ee748d1"
+  },
+  "payload_sha256": "2e85282a4d99c9159367eeb309d28ce1f9cdfc58e2cd2a6c3e53c41bb113181b"
+}
