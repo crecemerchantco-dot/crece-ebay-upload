@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'sheffield-385': ('sheffield-385.json', 'MW-2026-385', '14.95', '2026-12-04T12:00:00Z'),
     'oneida-384': ('oneida-384.json', 'MW-2026-384', '12.95', '2026-12-03T12:00:00Z'),
     'sheridan-383': ('sheridan-383.json', 'MW-2026-383', '12.95', '2026-12-02T12:00:00Z'),
     'spain-380': ('spain-380.json', 'MW-2026-380', '49.95', '2026-11-30T12:00:00Z'),
