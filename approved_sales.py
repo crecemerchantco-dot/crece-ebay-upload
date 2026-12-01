@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'plaque-390': ('plaque-390.json', 'MW-2026-390', '9.95', '2026-12-06T12:00:00Z'),
     'scarf-389': ('scarf-389.json', 'MW-2026-389', '14.95', '2026-12-05T12:00:00Z'),
     'gratin-388': ('gratin-388.json', 'MW-2026-388', '29.95', '2026-12-03T12:00:00Z'),
     'mk-387': ('mk-387.json', 'MW-2026-387', '29.95', '2026-12-02T12:00:00Z'),
