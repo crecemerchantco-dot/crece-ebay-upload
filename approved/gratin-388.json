@@ -1,0 +1,133 @@
+{
+  "inventory_id": "MW-2026-388",
+  "price_disclosed": "29.95",
+  "scheduled_eastern": "2026-12-03T07:00:00-05:00",
+  "publication_label": "Thursday, December 3, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Do these for eBay on Thursday.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-388",
+    "product": {
+      "title": "Portugal Porcelain Oval Au Gratin Baking Dishes Set of 3 Cobalt Blue White",
+      "description": "<p>Bake and serve individual gratins in these three Portuguese porcelain dishes, with glossy cobalt-blue exteriors and handles at both ends.</p><p>Each measures about 8\u215d \u00d7 4\u00be inches. Stacked height is 2\u00be inches; combined unpacked weight is 2 lb 3 oz. Bases are marked oven, dishwasher and microwave safe.</p><p>Pre-owned with light base wear and a fine surface line on one underside. All three were inspected for cracks; none found.</p>",
+      "categories": {
+        "primaryCategoryId": "262374"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Light base wear and a fine surface line on one underside. No cracks found on inspection."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Au Gratin Dish"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Porcelain"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "Portugal"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Oval"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/~XoAAeSw1L1rDjFH/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/X~YAAeSw58RrDjFI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/i1kAAeSw2b9rDjFJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/fsIAAeSwzdprDjFK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/fsMAAeSwzdprDjFL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/f14AAeSw289rDjFM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/gn0AAeSwfPZrDjFN/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/iSgAAeSwcUFrDjFO/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/jiwAAeSwt-9rDjFP/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-388",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "29.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 9,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "531c9c34dfd3a4f1f0d2224947b22fc8"
+  },
+  "payload_sha256": "1f04b82a753a53a7c12b7c945027cd29bc8b7e4f4bc2777507d077ee64fd1e2c"
+}
