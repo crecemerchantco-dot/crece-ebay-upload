@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'gratin-388': ('gratin-388.json', 'MW-2026-388', '29.95', '2026-12-03T12:00:00Z'),
     'mk-387': ('mk-387.json', 'MW-2026-387', '29.95', '2026-12-02T12:00:00Z'),
     'mikasa-345': ('mikasa-345.json', 'MW-2026-345', '79.95', '2026-12-01T12:00:00Z'),
     'hazel-atlas-pink-346': ('hazel-atlas-pink-346.json', 'MW-2026-346', '22.95', '2026-11-30T12:00:00Z'),
