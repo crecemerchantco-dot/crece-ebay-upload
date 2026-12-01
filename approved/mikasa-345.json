@@ -1,0 +1,134 @@
+{
+  "inventory_id": "MW-2026-345",
+  "price_disclosed": "79.95",
+  "scheduled_eastern": "2026-12-01T07:00:00-05:00",
+  "publication_label": "Tuesday, December 1, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, I approve all listings",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-345",
+    "product": {
+      "title": "Mikasa Renaissance White D4900 Crescent Salad Plates Set of 4 Japan",
+      "description": "<div><p>These four Mikasa crescent plates tuck neatly beside a dinner plate, with an embossed basketweave rim that dresses up even a simple side salad.</p><p>Set of four Renaissance White D4900 crescent salad plates, made in Japan. Each measures approximately 9\u00bc \u00d7 5\u00bd inches. Stack height is 1\u00be inches. Combined unpacked weight is 2 lb 11 oz.</p><p>Pre-owned with faint surface marks visible in the photos.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262379"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned with faint surface marks visible in the photos."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Mikasa"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Salad Plate"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "White"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Renaissance White"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "Japan"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/RIEAAeSwGG9rDiy6/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/RIYAAeSwGG9rDiy7/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/5UsAAeSw60RrDiy8/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/aIYAAeSwtYprDiy9/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/5bQAAeSw-o5rDiy-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/4uMAAeSw1L1rDiy~/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/5csAAeSw-o5rDiy~/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/bZQAAeSwH6FrDizB/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/8JIAAeSwxmprDizC/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/aE4AAeSwv6prDizD/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-345",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "79.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-01T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 14,
+            "width": 10,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 5,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "7972efe4a10dd320009428c9d6b1d14a"
+  },
+  "payload_sha256": "46bee2b3bbb99ac5bc5b19ac7f7409bf4ee6c5c36c98941f91fc66075bfbf2c7"
+}
