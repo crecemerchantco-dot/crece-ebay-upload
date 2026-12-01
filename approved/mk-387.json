@@ -1,0 +1,122 @@
+{
+  "inventory_id": "MW-2026-387",
+  "price_disclosed": "29.95",
+  "scheduled_eastern": "2026-12-02T07:00:00-05:00",
+  "publication_label": "Wednesday, December 2, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Okay, list them in both places",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-387",
+    "product": {
+      "title": "MK Marked Ceramic Boomerang Dishes Set of 4 Cream Gold Tone Rim MCM Style",
+      "description": "<p>Sweeping boomerang curves and mottled gold-tone rims give these four cream ceramic dishes a classic mid-century look.</p><p>Set of four glazed ceramic dishes with impressed MK marks. Approximately 7 \u00d7 3\u00bd inches with a 2\u00bd-inch stack height. Combined unpacked weight 1 lb 13 oz.</p><p>Pre-owned with visible glaze crazing, light surface marks and an uneven dark and gold-tone rim finish. See photos.</p>",
+      "categories": {
+        "primaryCategoryId": "262374"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Visible glaze crazing, light surface marks and uneven dark and gold-tone rim finish."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Dish"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Cream"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/e0gAAeSwUiRrDi-A/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/d7oAAeSw5iprDi-C/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/5c4AAeSwrGxrDi-D/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/cIsAAeSw~9lrDi-E/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/8xQAAeSwvo1rDi-F/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/A9MAAeSwxmprDi-G/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/9LQAAeSw-o5rDi-H/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/8d8AAeSw1L1rDi-I/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ctUAAeSwlxRrDi-I/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/66EAAeSwCARrDi-J/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-387",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "29.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-02T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 8,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "87a6b36b2d1163ec52d6d9519fcdecf5"
+  },
+  "payload_sha256": "fc3ad2b462a5f2d95ef04c94af4317042cae784a20e7f7d50703a9dfe2f6d1f6"
+}
