@@ -1,0 +1,100 @@
+{
+  "inventory_id": "MW-2026-390",
+  "price_disclosed": "9.95",
+  "scheduled_eastern": "2026-12-06T07:00:00-05:00",
+  "publication_label": "Sunday, December 6, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Okay, all of that works. I would like this to be published on eBay on Sunday",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-390",
+    "product": {
+      "title": "The Last Supper Raised Relief Wall Plaque Cream Black 6.5 Inch Christian Decor",
+      "description": "<p>Cream-colored figures stand out in raised relief against a black backing on this compact Last Supper wall plaque.</p><p>Measures 6\u00bd \u00d7 2\u215c \u00d7 \u00bd inches and weighs 1.3 oz. Hanging slot on the back. The relief appears to be molded plastic.</p><p>Pre-owned with light scratches on the black backing and scattered dark specks in the relief recesses.</p>",
+      "categories": {
+        "primaryCategoryId": "13771"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Light scratches on the black backing and scattered dark specks in the relief recesses."
+      },
+      "aspects": [
+        {
+          "name": "Religion",
+          "values": [
+            "Christianity"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/mC0AAeSwmZhrDjap/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/DW8AAeSwRzZrDjaq/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/oywAAeSwUiRrDjar/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ozAAAeSwUiRrDjas/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ly4AAeSw4qZrDjat/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/l~gAAeSwLPFrDjau/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-390",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "9.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-06T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 9,
+            "width": 5,
+            "height": 3
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 6
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "355c39039deb7ca1751183164e15df63"
+  },
+  "payload_sha256": "374c961348bb322d85c5b5682aedf4af324a53a5a0a438c35645ca54e026aed0"
+}
