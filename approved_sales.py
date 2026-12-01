@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'mikasa-345': ('mikasa-345.json', 'MW-2026-345', '79.95', '2026-12-01T12:00:00Z'),
     'hazel-atlas-pink-346': ('hazel-atlas-pink-346.json', 'MW-2026-346', '22.95', '2026-11-30T12:00:00Z'),
     'hazel-atlas-347': ('hazel-atlas-347.json', 'MW-2026-347', '21.95', '2026-12-06T12:00:00Z'),
     'rogers-386': ('rogers-386.json', 'MW-2026-386', '24.95', '2026-12-05T12:00:00Z'),
