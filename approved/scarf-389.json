@@ -1,0 +1,125 @@
+{
+  "inventory_id": "MW-2026-389",
+  "price_disclosed": "14.95",
+  "scheduled_eastern": "2026-12-05T07:00:00-05:00",
+  "publication_label": "Saturday, December 5, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, I confirm the prices and opening line. Okay, list these in, list this in both places",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-389",
+    "product": {
+      "title": "Olive Ochre Navy Paisley Medallion Square Scarf 19 Inch Neckerchief",
+      "description": "<p>Olive, ochre, and navy paisley frame a bold central medallion on this lightweight square scarf, sized to wear at the neck or tuck into a jacket pocket.</p><p>19 \u00d7 19 inches. Pre-owned with visible fold creases. Fiber content and maker unknown.</p>",
+      "categories": {
+        "primaryCategoryId": "45238"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned with visible fold creases."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Scarf"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Paisley"
+          ]
+        },
+        {
+          "name": "Department",
+          "values": [
+            "Unisex Adults"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ky8AAeSw--hrDjT0/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/nIYAAeSwG29rDjT1/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/n0cAAeSwByxrDjT3/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/nZsAAeSwhRFrDjT4/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ozgAAeSwIFxrDjT5/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/bSoAAeSwX4RrDjT7/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/CSkAAeSwzy1rDjT8/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-389",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "14.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-05T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 8,
+            "width": 6,
+            "height": 1
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 3
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "61fdcc463ba88fa08e9a54651738a4c1"
+  },
+  "payload_sha256": "cb364badf5fb60f048185e218375946c10c058b61db7942675dc69631919ba40"
+}
