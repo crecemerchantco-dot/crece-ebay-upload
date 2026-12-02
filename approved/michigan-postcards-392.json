@@ -1,0 +1,118 @@
+{
+  "inventory_id": "MW-2026-392",
+  "price_disclosed": "16.95",
+  "scheduled_eastern": "2026-12-03T07:00:00-05:00",
+  "publication_label": "Thursday, December 3, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Confirm. eBay for tomorrow morning.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-392",
+    "product": {
+      "title": "Vintage Michigan Postcard Lot 3 Soo Locks Tahquamenon Falls Mackinac Bridge",
+      "description": "<p>A lake freighter in the Soo Locks, fall color at Tahquamenon Falls, and fog on the Mackinac Bridge capture three classic Michigan views.</p><h3>Condition</h3><p>All three appear unposted. They show age toning, light edge and corner wear, and small marks. The Soo Locks front has a faint crease or surface line. See the front and back photos.</p><h3>Details</h3><ul><li>Soo Locks, Sault Ste. Marie \u2014 L. L. Cook Co. Giant Post Card, J-54 / 95141.</li><li>Lower Tahquamenon Falls \u2014 L. L. Cook Co. Giant Post Card, J-4.</li><li>The Mackinac Bridge in fog \u2014 Hiawatha Card Co., \u00a91962, 32305-H, photo by L. H. Tuttle.</li></ul><h3>Included</h3><p>Two 9 \u00d7 6 inch giant postcards and one 5\u00bd \u00d7 3\u00bd inch standard postcard, sold together.</p><h3>Packing &amp; Shipping</h3><p>The cards ship flat between stiffeners in a rigid mailer.</p>",
+      "categories": {
+        "primaryCategoryId": "262042"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Appear unposted. Age toning, light edge and corner wear, small marks, and a faint crease or surface line on the Soo Locks front."
+      },
+      "aspects": [
+        {
+          "name": "Region",
+          "values": [
+            "Michigan"
+          ]
+        },
+        {
+          "name": "Country",
+          "values": [
+            "United States"
+          ]
+        },
+        {
+          "name": "Postage Condition",
+          "values": [
+            "Unposted"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "3"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/tUQAAeSwnZJrEBAz/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/puMAAeSwt2RrEBA1/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/s2AAAeSwKwVrEBA2/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/qs8AAeSwgEprEBA3/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/qYMAAeSw-1FrEBBo/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/pz8AAeSwiAdrEBBD/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-392",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "16.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 11,
+            "width": 8,
+            "height": 1
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 6
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "ba23b7cb1fcdf526361612249668c3df"
+  },
+  "payload_sha256": "ad9aefcc5a1d0907aeb35d3adf07d8037eca40bdf0e543e39d642afa6fad4d92"
+}
