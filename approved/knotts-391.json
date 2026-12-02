@@ -1,0 +1,136 @@
+{
+  "inventory_id": "MW-2026-391",
+  "price_disclosed": "29.95",
+  "scheduled_eastern": "2026-12-03T07:00:00-05:00",
+  "publication_label": "Thursday, December 3, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yeah, schedule for tomorrow.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-391",
+    "product": {
+      "title": "Vintage Knott's Berry Farm Ghost Town Postcard Lot of 12 Buena Park CA",
+      "description": "<p>Step into Knott\u2019s Berry Farm\u2019s Ghost Town through black-and-white views of the Silver Dollar Saloon, Sad Eye Joe\u2019s jail, and a covered wagon ride.</p><p>Vintage souvenir postcards from Knott\u2019s Berry Farm in Buena Park, California.</p><h3>Condition</h3><p>Appear unposted. Some cards show edge and corner wear, light discoloration, spotting and slight curling. One card has a visible crease.</p><h3>Details</h3><p>Each card measures approximately 5\u00bd \u00d7 3\u00bd inches. Divided backs include Knott\u2019s Berry Farm and Ghost Town \u201cPitchur Gallery\u201d markings.</p><h3>Included</h3><p>12 postcards with 11 distinct views, including two copies of the Silver Dollar Saloon street scene.</p><h3>Packing &amp; Shipping</h3><p>Cards ship together between protective stiffeners in a rigid mailer.</p>",
+      "categories": {
+        "primaryCategoryId": "262042"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Unposted as pictured. Some edge/corner wear, light discoloration and spotting, slight curling, and a visible crease on one card."
+      },
+      "aspects": [
+        {
+          "name": "City",
+          "values": [
+            "Buena Park"
+          ]
+        },
+        {
+          "name": "Region",
+          "values": [
+            "California"
+          ]
+        },
+        {
+          "name": "Country",
+          "values": [
+            "United States"
+          ]
+        },
+        {
+          "name": "Subject",
+          "values": [
+            "Amusement Park"
+          ]
+        },
+        {
+          "name": "Theme",
+          "values": [
+            "Amusement Parks"
+          ]
+        },
+        {
+          "name": "Postage Condition",
+          "values": [
+            "Unposted"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "12"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/L8EAAeSwUiRrDr7M/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/NgUAAeSwBHtrDr7N/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/MwoAAeSwjjRrDr7P/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/KEYAAeSwCuRrDr7Q/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/hsIAAeSwxrBrDr7R/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/DjYAAeSwmOprDr7S/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-391",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "29.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 8,
+            "width": 6,
+            "height": 1
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 5
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "dcc139d44104ca318e7626f3fda04f80"
+  },
+  "payload_sha256": "44b4663fa097e1429d444b23dd761861a1526cbe3765333f4c3b82e9d2de1cd1"
+}
