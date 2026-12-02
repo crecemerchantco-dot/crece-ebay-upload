@@ -1,0 +1,142 @@
+{
+  "inventory_id": "MW-2026-393",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-03T07:00:00-05:00",
+  "publication_label": "Thursday, December 3, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Schedule this for tomorrow",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-393",
+    "product": {
+      "title": "Cartridge World TN760 Black High Yield Toner for Brother CWB-TN760KHY Sealed",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222\"><h2>Cartridge World TN760 High-Yield Black Toner</h2><p>Keep a high-yield black toner spare on hand for your compatible Brother laser printer. This Cartridge World Premium Series cartridge replaces Brother TN760BK.</p><h3>Condition</h3><p>Retail carton is open and shows light shelf wear. The cartridge remains sealed in its original inner packaging. The box states that the cartridge uses new and professionally refurbished components.</p><h3>Details</h3><p>Part number CWB-TN760KHY. Fits Brother DCP-L2550DW, HL-L2350DW, HL-L2370DW, HL-L2390DW, HL-L2395DW, MFC-L2710DW, MFC-L2750DW as marked on the box.</p><h3>Included</h3><p>One sealed cartridge, original retail carton and installation instructions.</p><h3>Packing &amp; Shipping</h3><p>The retail carton will be cushioned in an outer shipping box.</p></div>",
+      "categories": {
+        "primaryCategoryId": "16204"
+      },
+      "itemCondition": {
+        "conditionId": "1500",
+        "conditionDescription": "Retail carton is open and shows light shelf wear. The cartridge remains sealed in its original inner packaging."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Cartridge World"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Remanufactured"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Black"
+          ]
+        },
+        {
+          "name": "MPN",
+          "values": [
+            "CWB-TN760KHY"
+          ]
+        },
+        {
+          "name": "Compatible Brand",
+          "values": [
+            "For Brother"
+          ]
+        },
+        {
+          "name": "Compatible Model",
+          "values": [
+            "DCP-L2550DW",
+            "HL-L2350DW",
+            "HL-L2370DW",
+            "HL-L2390DW",
+            "HL-L2395DW",
+            "MFC-L2710DW",
+            "MFC-L2750DW"
+          ]
+        },
+        {
+          "name": "Print Technology",
+          "values": [
+            "Laser"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/L9YAAeSw1sVrEDkl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/IsgAAeSwzCFrEDkV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ItUAAeSwiQdrEDkW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/Jh0AAeSwenFrEDkX/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/Lo0AAeSwB01rEDkZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/LigAAeSw9bBrEDkZ/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-393",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 16,
+            "width": 8,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "f71167296f143259b66264476c911ee5"
+  },
+  "payload_sha256": "ed44b154ade3deea81429adb442f0615a38f609bd0d292acad99c77987956e5f"
+}
