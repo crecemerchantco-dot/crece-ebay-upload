@@ -1,0 +1,124 @@
+{
+  "inventory_id": "MW-2026-394",
+  "price_disclosed": "39.95",
+  "scheduled_eastern": "2026-12-04T07:00:00-05:00",
+  "publication_label": "Friday, December 4, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Let's go ahead and list this tomorrow on eBay",
+  "shipping_description": "buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-394",
+    "product": {
+      "title": "Turquoise Blue Murrine Art Glass Bowl Multicolor Confetti Gold-Tone Flecks",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Turquoise Blue Art Glass Bowl</h2><p>Set this turquoise glass bowl where it catches the light and the gold-tone flecks sparkle between swirls of color. The translucent blue glass has multicolored murrine-style patterns and confetti-like glass fragments.</p><p><strong>Condition</strong><br>Pre-owned. See the close-up photos of the rim, interior and base.</p><p><strong>Details</strong><br>4\u00be inches across the rim and 2 inches tall. Maker, age and origin are unknown.</p><p><strong>Included</strong><br>One decorative glass bowl.</p><p><strong>Packing &amp; Shipping</strong><br>Shipped in a corrugated carton with cushioning to protect the rim and base.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262366"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned. See photos of rim, interior and base."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Bowl"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Round"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ACUAAeSwqb9rEaop/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/~TMAAeSwziNrEaor/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/G1kAAeSw6i5rEaos/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/sgIAAeSwoK1rEaot/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/~qcAAeSw54lrEaou/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/tm8AAeSwgEprEaov/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-394",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "39.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-04T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 10,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "984778997472d176a3240a65ef46fd91"
+  },
+  "payload_sha256": "94a964cb12deecf1f6274d8efce8d435d0696809b86c09bd6ad7bad3850f6cd1"
+}
