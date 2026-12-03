@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'turquoise-bowl-394': ('turquoise-bowl-394.json', 'MW-2026-394', '39.95', '2026-12-04T12:00:00Z'),
     'toner-393': ('toner-393.json', 'MW-2026-393', '19.95', '2026-12-03T12:00:00Z'),
     'michigan-postcards-392': ('michigan-postcards-392.json', 'MW-2026-392', '16.95', '2026-12-03T12:00:00Z'),
     'knotts-391': ('knotts-391.json', 'MW-2026-391', '29.95', '2026-12-03T12:00:00Z'),
