@@ -1,0 +1,140 @@
+{
+  "inventory_id": "MW-2026-395",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-05T07:00:00-05:00",
+  "publication_label": "Saturday, December 5, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Approve both as written, confirming eBay $24.95 with Best Offer for Dec 5 at 7 a.m. Eastern and approved opening sentence.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-395",
+    "product": {
+      "title": "SCC Castelli Cesare Marchesini Harvest Decorative Plates 10.25 in Pair",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>SCC Castelli Harvest Plates</h2><p>Golden wheat fields and grape-laden vines bring two colorful harvest scenes to your wall. These two glazed ceramic plates carry the blue SCC Castelli castle mark and feature harvest artwork attributed to Cesare Marchesini.</p><h3>Condition</h3><p>Pre-owned. Light surface marks and foot-ring rubs are visible, along with the small holes on the back shown in the photos. No obvious chips or cracks are visible in the photos.</p><h3>Details</h3><p>Each plate measures 10\u00bc inches across. Together they measure 1\u00be inches stacked and weigh 3 lb 2.2 oz. Both are marked \u201cNOT FOR FOOD USE.\u201d For display only.</p><h3>Included</h3><p>Two plates, one wheat harvest and one grape harvest.</p><h3>Packing &amp; Shipping</h3><p>Each plate will be wrapped individually. Buyer-paid calculated shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "261612"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned. Light surface marks and foot-ring rubs are visible, along with the small holes on the back shown in the photos. No obvious chips or cracks are visible in the photos."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "SCC Castelli"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Collector Plate"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Round"
+          ]
+        },
+        {
+          "name": "Item Diameter",
+          "values": [
+            "10.25 in"
+          ]
+        },
+        {
+          "name": "Theme",
+          "values": [
+            "Harvest"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/1SEAAeSwoK1rEu9l/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/E58AAeSwdytrEu9m/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ZIcAAeSwDnRrEu9n/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/3WAAAeSwGzdrEu9p/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/CvQAAeSwxIFrEu9q/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/ZoYAAeSw9bBrEu9q/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/FMAAAeSwQiRrEu9r/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/D-AAAeSwWUhrEu9s/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/D68AAeSw9HVrEu9t/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/a5QAAeSw1OxrEu9v/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-395",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-05T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 14,
+            "width": 14,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 5,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "c4b5c16c456e72740a2ecd13f3746f69"
+  },
+  "payload_sha256": "e2e059b7c5d18f5fb04e69a58e905fe7e8c1f88451968be310032511600ddc1e"
+}
