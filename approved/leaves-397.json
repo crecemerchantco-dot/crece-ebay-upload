@@ -1,0 +1,130 @@
+{
+  "inventory_id": "MW-2026-397",
+  "price_disclosed": "14.95",
+  "scheduled_eastern": "2026-12-07T07:00:00-05:00",
+  "publication_label": "Monday, December 7, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Schedule for Monday, December 7 at 7 a.m. Eastern as written.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-397",
+    "product": {
+      "title": "Leaves Catholic Magazine Sep Oct 1969 Garabandal Conchita Mariannhill Detroit",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Leaves \u2022 September\u2013October 1969</h2><p>A 1969 photo story on Conchita Gonz\u00e1lez offers a period look at Garabandal in this Detroit Catholic magazine. The Mariannhill Fathers of the American Province published this issue of <em>Leaves from the Garden of St. Bernard</em>.</p><h3>Condition</h3><p>Pre-owned vintage issue with age toning and spotting, worn edges and corners, bends and creases, and an original mailing imprint on the back cover. Page-by-page completeness has not been verified.</p><h3>Details</h3><ul><li>Volume 35, No. 5, September\u2013October 1969.</li><li>Features the Garabandal photo story, reader correspondence, and period advertisements for rosaries and Christmas cards.</li><li>English-language paper magazine, approximately 9 \u00d7 6 inches.</li></ul><h3>Included</h3><p>One original issue of the magazine.</p><h3>Packing &amp; Shipping</h3><p>Ships flat in a protective mailer with buyer-paid calculated shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "280"
+      },
+      "itemCondition": {
+        "conditionId": "6000",
+        "conditionDescription": "Pre-owned vintage issue with age toning and spotting, worn edges and corners, bends and creases, and an original mailing imprint on the back cover. Page-by-page completeness has not been verified."
+      },
+      "aspects": [
+        {
+          "name": "Publication Name",
+          "values": [
+            "Leaves from the Garden of St. Bernard"
+          ]
+        },
+        {
+          "name": "Publication Year",
+          "values": [
+            "1969"
+          ]
+        },
+        {
+          "name": "Language",
+          "values": [
+            "English"
+          ]
+        },
+        {
+          "name": "Publisher",
+          "values": [
+            "Mariannhill Fathers"
+          ]
+        },
+        {
+          "name": "Genre",
+          "values": [
+            "Religious & Spiritual"
+          ]
+        },
+        {
+          "name": "Topic",
+          "values": [
+            "Catholicism"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/GIEAAeSweb1rFDsU/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rlEAAeSwtP1rFDsV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/CaIAAeSwoK1rFDsW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/WEkAAeSwSj9rFDsX/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/EAMAAeSwenFrFDsZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/WpAAAeSwGzVrFDsa/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-397",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "14.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-07T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 11,
+            "width": 8,
+            "height": 1
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 4
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "e6a96c1c0f6bad898531bd311c218bd0"
+  },
+  "payload_sha256": "9de6ad21435ffebf43411cea851f1908900fcdf83271bf95ea5725fa10a8ddf5"
+}
