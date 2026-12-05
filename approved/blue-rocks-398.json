@@ -1,0 +1,127 @@
+{
+  "inventory_id": "MW-2026-398",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-08T07:00:00-05:00",
+  "publication_label": "Tuesday, December 8, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Facebook now, eBay Tuesday at 7 a.m. Eastern (Recommended)",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-398",
+    "product": {
+      "title": "Blue Hourglass Rocks Glasses Pair Flared Rim Heavy Base Lowball Tumblers",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Blue Hourglass Rocks Glasses</h2><p>Deep blue glass, flared rims, and thick bases give this pair of rocks glasses a sculptural profile. These two matching lowball tumblers have a pinched waist and smooth sides.</p><h3>Condition</h3><p>Pre-owned with fine surface marks and light base wear. No obvious chips or cracks in the photos.</p><h3>Details</h3><ul><li>Each measures approximately 3\u00be inches across the rim and base and 3\u215e inches tall.</li><li>Combined weight is 1 lb 4.1 oz.</li><li>No maker\u2019s mark is visible.</li></ul><h3>Included</h3><p>Two matching blue rocks glasses.</p><h3>Packing &amp; Shipping</h3><p>The glasses will be wrapped individually and cushioned in a corrugated carton. Buyer-paid calculated shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262360"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned with fine surface marks and light base wear. No obvious chips or cracks in the photos."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unmarked"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Rocks Glass"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "Two-Piece"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/tIYAAeSwnZJrFDzJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/W-8AAeSwSj9rFDzJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/VdEAAeSwbN1rFDzK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/W0wAAeSwiAdrFDzL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/EYoAAeSwTzZrFDzM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/EywAAeSwpKBrFDzN/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/q7EAAeSw1IVrFDzP/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/YEcAAeSwGatrFDzQ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rOAAAeSw9bBrFDzR/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-398",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-08T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 9,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 3,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "6de394401bf8824a0fd83eeb92320348"
+  },
+  "payload_sha256": "05a76825ae49a57c14a67605a3525687d91c76c96f1b3191589fcd94d6bc41a1"
+}
