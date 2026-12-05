@@ -1,0 +1,104 @@
+{
+  "inventory_id": "MW-2026-396",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-06T07:00:00-05:00",
+  "publication_label": "Sunday, December 6, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Publish Facebook now and schedule eBay for Sunday at 7 a.m. Eastern as written.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-396",
+    "product": {
+      "title": "Vintage Paula 1969 Psychedelic Heart Stationery Box & Writing Paper Lot",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Paula Psychedelic Heart Stationery</h2><p>Send a little late-’60s color through the mail with psychedelic hearts and bright floral swirls. This vintage boxed stationery lot includes assorted colorful writing sheets, some marked Paula © 69.</p><h3>Condition</h3><p>Pre-owned. The box shows edge and corner wear. Some sheets show light curling or age spotting. See photos.</p><h3>Details</h3><ul><li>Box measures 9½ × 6¼ × 1¾ inches.</li><li>Colorful sheets measure 8¾ × 5½ inches.</li><li>Zipper-design paper measures 7⅞ × 5¾ inches.</li><li>Folded medallion stationery measures 6 × 6 inches closed.</li></ul><h3>Included</h3><p>Heart-patterned box and assorted stationery, including the zipper-design paper and folded medallion stationery. Sold together as one lot.</p><h3>Packing &amp; Shipping</h3><p>Ships in a protective outer carton with buyer-paid calculated shipping. Returns accepted within 30 days, with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "165664"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned. The box shows edge and corner wear. Some sheets show light curling or age spotting. See photos."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Paula"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/CAMAAeSwK5JrFDlM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/BaAAAeSwoK1rFDlN/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/EbQAAeSw0CZrFDlO/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/EJwAAeSwuo9rFDlP/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/pPkAAeSw9bBrFDlR/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rG4AAeSwngJrFDlS/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/UHsAAeSwJZZrFDlT/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/paUAAeSwKrNrFDlV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/C1oAAeSwB2VrFDlW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/U2IAAeSwdytrFDlX/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-396",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-06T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 9,
+            "height": 4
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "6cc0e6a2239b51f34925a6ce201e474b"
+  },
+  "payload_sha256": "7a633bc2b9c72becb97ff19ecc50ce11c9206d0a0530ad44f2c1106f229df323"
+}
