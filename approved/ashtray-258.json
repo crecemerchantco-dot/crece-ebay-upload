@@ -1,0 +1,103 @@
+{
+  "inventory_id": "MW-2026-258",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-09T07:00:00-05:00",
+  "publication_label": "Wednesday, December 9, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "All right, let's list this as you said. And let's do it for this coming Wednesday",
+  "shipping_description": "Buyer-paid calculated FedEx Ground Economy",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-258",
+    "product": {
+      "title": "Stepped Ceramic Ashtray Quatrefoil Mottled Cream Mustard Glaze 9.75 in",
+      "categories": {
+        "primaryCategoryId": "594"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Small corner chip, glaze crazing, and underside scuffs and discoloration."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Ashtray"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/7PAAAeSw8kZrFdzS/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/8S8AAeSwQiRrFdzT/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/QjIAAeSwf~JrFdzU/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/QegAAeSw1sVrFdzV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/7RgAAeSwTfhrFdzW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/lVcAAeSwgEprFdzX/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/jsQAAeSwwohrFdzY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/h8UAAeSwughrFdzZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/k1gAAeSwpKBrFdza/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2 style=\"font-size:22px;\">Stepped Ceramic Quatrefoil Ashtray</h2>\n<p>The stepped rim and mottled mustard glaze give this ceramic ashtray a sculptural look on a coffee table or bar cart. This one-piece mold-cast ceramic ashtray has a cream, mustard and dark mottled glaze and a raised X-shaped cigarette rest. Faint underside lettering suggests a possible Atlantic Mold attribution.</p>\n<h3>Condition</h3><p>Small chip on one outer corner, visible glaze crazing, and scuffs and discoloration on the underside. See photos for close-ups.</p>\n<h3>Details</h3><ul><li>9\u00bd \u00d7 9\u00be \u00d7 2\u00bc inches</li><li>2 lb 0.6 oz before packing</li></ul>\n<h3>Included</h3><p>One ceramic ashtray.</p>\n<h3>Packing &amp; Shipping</h3><p>The rim and center rest will be cushioned for shipment. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p>\n</div>\n"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-258",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-09T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "284459303018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 15,
+            "width": 15,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 3,
+            "minorUnit": 11
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "303df3bd95ea1dd7206289dec8519e5e"
+  },
+  "payload_sha256": "7ee94bacb6a3bed1f05ef03dadad2f2a4f3bbdf3315692421913e99d7016eaa8"
+}
