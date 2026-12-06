@@ -1,0 +1,123 @@
+{
+  "inventory_id": "MW-2026-257",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-11T07:00:00-05:00",
+  "publication_label": "Friday, December 11, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes. Tray width corrected to four and a half inches.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-257",
+    "product": {
+      "title": "3 Piece Carving Set 2 Serrated Knives Fork Wood Grain Handles Fitted Tray",
+      "categories": {
+        "primaryCategoryId": "177005"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Surface scratches and spotting on the metal, small handle marks, and scuffs and finish wear on the tray."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Carving Set"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "3"
+          ]
+        },
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Set Includes",
+          "values": [
+            "Carving Knife",
+            "Carving Fork"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/WJMAAeSwnZJrFeNQ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/p3AAAeSweyRrFeNR/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/XhcAAeSw4z9rFeNT/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/VqIAAeSwGlVrFeNV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/VpMAAeSwG5FrFeNW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/WW4AAeSwqb9rFeNY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/TrMAAeSwoAtrFeNY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/p-4AAeSwLAdrFeNZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/-XoAAeSwWUhrFeNb/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/oBMAAeSwwohrFeNc/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Three-Piece Carving Set with Fitted Wooden Tray</h2><p>Two serrated knives and a two-prong fork nest in a fitted wooden tray, ready to bring to the table for carving. All three pieces have matching reddish-brown wood-grain handles.</p><h3>Condition</h3><p>Used. The metal shows surface scratches and spotting, the handles show small marks, and the holder shows scuffs and finish wear. The blade etch is faint.</p><h3>Details</h3><ul><li>Large knife 12\u00bd inches overall</li><li>Small knife 10\u00bc inches overall</li><li>Carving fork 9\u00be inches overall</li><li>Fitted tray 15 \u00d7 4\u00bd \u00d7 \u00be inches</li></ul><h3>Included</h3><p>Two knives, one carving fork and the fitted tray.</p><h3>Packing &amp; Shipping</h3><p>Utensils will be secured and the tray cushioned in a rigid carton. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p></div>\n"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-257",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-11T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 17,
+            "width": 7,
+            "height": 3
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 6
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "ec18c77319acb949557f6e9427411b0c"
+  },
+  "payload_sha256": "b6151662c8684db669bdb2b53c738f1157a83345abdf6d6f5455e4917b53f8bc"
+}
