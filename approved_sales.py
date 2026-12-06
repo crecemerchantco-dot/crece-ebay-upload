@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'leaf-plates-404': ('leaf-plates-404.json', 'MW-2026-404', '79.95', '2026-12-12T12:00:00Z'),
     'carving-257': ('carving-257.json', 'MW-2026-257', '19.95', '2026-12-11T12:00:00Z'),
     'steak-knives-256': ('steak-knives-256.json', 'MW-2026-256', '22.95', '2026-12-10T12:00:00Z'),
     'ashtray-258': ('ashtray-258.json', 'MW-2026-258', '24.95', '2026-12-09T12:00:00Z'),
