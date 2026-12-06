@@ -1,0 +1,118 @@
+{
+  "inventory_id": "MW-2026-163",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-08T07:00:00-05:00",
+  "publication_label": "Tuesday, December 8, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, approving $19.95 and Tuesday at 7 a.m. Eastern as proposed.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-163",
+    "product": {
+      "title": "Vintage Mount Rushmore Cast Iron Trivet Black Hills South Dakota Souvenir",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Mount Rushmore Cast Iron Souvenir Trivet</h2><p>A raised Mount Rushmore medallion sits inside a cast-iron sunburst on this Black Hills souvenir trivet. The black openwork frame has three feet and a loop for hanging.</p><h3>Condition</h3><p>The center medallion shows extensive finish loss, small edge chips and fine surface cracking. The cast-iron frame has finish wear and spots of oxidation. All three feet are present.</p><h3>Details</h3><ul><li>Medallion marked MT. RUSHMORE NAT\u2019L MEMORIAL / BLACK HILLS / SO. DAK.</li><li>Measures 9 \u00d7 5\u00bd \u00d7 1 inch. Weighs 15.8 oz.</li></ul><h3>Included</h3><p>One souvenir trivet.</p><h3>Packing &amp; Shipping</h3><p>The medallion and frame will be padded in a corrugated box. Buyer-paid calculated shipping. Returns accepted within 30 days, with buyer-paid return shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "20651"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "The center medallion shows extensive finish loss, small edge chips and fine surface cracking. The cast-iron frame has finish wear and spots of oxidation. All three feet are present."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Trivet"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Cast Iron"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/c3kAAeSwLAdrFWWe/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTU0/z/HUkAAeSwoAtrFWWf/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/cmQAAeSwgEprFWWg/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUw/z/b0IAAeSw1nFrFWWi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/aTkAAeSwdUBrFWWj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/cE8AAeSwQ4JrFWWl/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-163",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-08T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 9,
+            "height": 4
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 12
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "27786ae60f3944330983a0fa89c5627f"
+  },
+  "payload_sha256": "44102d9092d3d73eefb1afdfbbc83044373f778993da331755ea9919c45ce3a4"
+}
