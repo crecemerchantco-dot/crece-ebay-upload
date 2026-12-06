@@ -1,0 +1,121 @@
+{
+  "inventory_id": "MW-2026-256",
+  "price_disclosed": "22.95",
+  "scheduled_eastern": "2026-12-10T07:00:00-05:00",
+  "publication_label": "Thursday, December 10, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "It's available and we should list it on Thursday.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-256",
+    "product": {
+      "title": "Washington Forge Town & Country 6 Serrated Steak Knives with Wood Tray",
+      "categories": {
+        "primaryCategoryId": "177005"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Used. Blade scratches and spotting. Fitted tray has scratches, finish wear and a pale mark."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Washington Forge"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Steak Knife"
+          ]
+        },
+        {
+          "name": "Set Includes",
+          "values": [
+            "Steak Knife"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "6"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/VY4AAeSw-rlrFd7L/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/8UUAAeSwUvxrFd7M/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/lrcAAeSwQ4JrFd7O/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/m6gAAeSw0CZrFd7P/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/mZgAAeSwW6BrFd7Q/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/T8kAAeSwKkVrFd7R/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/98AAAeSwGzVrFd7S/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/7Q8AAeSw~BJrFd7T/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/mZsAAeSwW6BrFd7T/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Washington Forge Town &amp; Country Steak Knife Set</h2><p>Six tapered wood-grain handles line up neatly in the original Town &amp; Country tray, ready for a steak dinner. This set includes six matching serrated stainless steel steak knives in a fitted wooden holder.</p><h3>Condition</h3><p>Used with visible scratches and spotting on the blades. The tray shows scratches, finish wear and a pale mark near one end.</p><h3>Details</h3><ul><li>Knives measure 8\u215c inches overall.</li><li>Tray measures 10\u215d \u00d7 5 3/16 \u00d7 \u00be inches. Its underside label identifies the holder as made in the Philippines.</li></ul><h3>Included</h3><p>Six knives and the fitted wooden tray.</p><h3>Packing &amp; Shipping</h3><p>Knives will be secured and the tray cushioned in a rigid carton. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p></div>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-256",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "22.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-10T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 8,
+            "height": 4
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 13
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "bfbd393e2b85bfa112638249de945486"
+  },
+  "payload_sha256": "a3f207d01bef5aff74be25673e3de55e59cf7600482a94ac24e73ef2470329cd"
+}
