@@ -1,0 +1,137 @@
+{
+  "inventory_id": "MW-2026-156",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-13T07:00:00-05:00",
+  "publication_label": "Sunday, December 13, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, let's do that.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-156",
+    "product": {
+      "title": "Steubenville Woodfield Gray Leaf Snack Plates Set of 2 Vintage 9 Inch",
+      "categories": {
+        "primaryCategoryId": "36030"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Light surface wear and underside foot-ring discoloration. No chips, cracks or crazing reported."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Steubenville"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Snack Plate"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Woodfield"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Gray"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "Two-Piece"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "United States"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/CqgAAeSw41hrFefm/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/XQEAAeSwKMlrFefo/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/AhUAAeSwzCFrFefp/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/r2IAAeSwT8FrFefq/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rNEAAeSwZd9rFefr/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/YSQAAeSwDnRrFefs/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/pL8AAeSwdUBrFefs/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Steubenville Woodfield Gray Leaf Plates</h2><p>Raised leaf veins and a soft gray glaze give these two Steubenville Woodfield plates a sculptural look. Both have molded leaf rims and impressed Woodfield and Steubenville marks underneath.</p><h3>Condition</h3><p>Light surface wear and underside foot-ring discoloration. No chips, cracks or crazing reported.</p><h3>Details</h3><ul><li>Glazed ceramic in gray</li><li>Pair measures 9 \u00d7 8\u00bd \u00d7 1\u00be inches stacked</li><li>Combined unpacked weight 1 lb 10.6 oz</li></ul><h3>Included</h3><p>Two leaf-shaped plates.</p><h3>Packing &amp; Shipping</h3><p>Both plates will be individually wrapped, separated and cushioned for shipment. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p></div>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-156",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-13T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 15,
+            "width": 15,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 3,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "35a8a72a2a79fed08a1e286d17fb0719"
+  },
+  "payload_sha256": "0d8b158183d914388b02aa446dfb04b50ee1a784c13d49d216c64984fd58ac2c"
+}
