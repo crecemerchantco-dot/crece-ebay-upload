@@ -1,0 +1,134 @@
+{
+  "inventory_id": "MW-2026-404",
+  "price_disclosed": "79.95",
+  "scheduled_eastern": "2026-12-12T07:00:00-05:00",
+  "publication_label": "Saturday, December 12, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Approved $79.95 for Saturday and the opening line. Yes, let's go ahead and list it.",
+  "shipping_description": "Buyer-paid calculated FedEx Ground Economy",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-404",
+    "product": {
+      "title": "SP Collection France Ceramic Leaf Plates Set of 6 Coral Green Yellow 9.5 in",
+      "categories": {
+        "primaryCategoryId": "36030"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned, with visible glaze variation, scattered surface marks and foot-ring wear. See photos of all six plates."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "SP Collection"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Plate Set"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "Six-Piece"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "France"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/C1kAAeSwGzVrFeZh/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/Bi8AAeSwTfhrFeZi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/AncAAeSwRcNrFeZj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/AMYAAeSw~BJrFeZk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/A5gAAeSwxIFrFeZl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/CFkAAeSwbN1rFeZm/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/AVQAAeSwWUhrFeZn/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/BioAAeSw141rFeZo/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/rucAAeSwgkdrFeZp/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/XnwAAeSwG5FrFeZp/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>SP Collection French Ceramic Leaf Plates, Set of Six</h2><p>Coral, olive green, and golden yellow bring autumn color to the table in this six-piece set of French leaf plates. The glossy ceramic plates share raised leaf veins and pointed rims.</p><h3>Condition</h3><p>Pre-owned with glaze variation, scattered surface marks and wear on the foot rings. See photos of the faces, backs and marks.</p><h3>Details</h3><ul><li>Approximately 9\u00bd \u00d7 9\u00bd inches each</li><li>Underside marks include SP Collection and Made in France</li></ul><h3>Included</h3><p>Six plates, two each in coral, olive green and golden yellow.</p><h3>Packing &amp; Shipping</h3><p>Each plate will be wrapped separately and cushioned for shipping. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p></div>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-404",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "79.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-12T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "284459303018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 17,
+            "width": 17,
+            "height": 13
+          },
+          "packageWeight": {
+            "majorUnit": 10,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "2910ef1f97948bbc2e8ce7b5d8835ac4"
+  },
+  "payload_sha256": "d9929b17910e4c052534ecc5a57576466cdd7ee1f0f1c9f696622859c42a87fa"
+}
