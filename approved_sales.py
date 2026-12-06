@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'emig-167': ('emig-167.json', 'MW-2026-167', '17.95', '2026-12-07T12:00:00Z'),
     'blue-rocks-398': ('blue-rocks-398.json', 'MW-2026-398', '19.95', '2026-12-08T12:00:00Z'),
     'leaves-397': ('leaves-397.json', 'MW-2026-397', '14.95', '2026-12-07T12:00:00Z'),
     'paula-396': ('paula-396.json', 'MW-2026-396', '24.95', '2026-12-06T12:00:00Z'),
