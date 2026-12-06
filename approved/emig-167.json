@@ -1,0 +1,119 @@
+{
+  "inventory_id": "MW-2026-167",
+  "price_disclosed": "17.95",
+  "scheduled_eastern": "2026-12-07T07:00:00-05:00",
+  "publication_label": "Monday, December 7, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, let's do such. Approval of $17.95 and Monday at 7 a.m. Eastern as proposed.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-167",
+    "product": {
+      "title": "Vintage EMIG T-54 Cast Iron Sad Iron Trivet Double Heart Handle",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>EMIG T-54 Cast Iron Trivet</h2><p>A double-heart handle and open scrollwork make this cast-iron trivet worth displaying between uses. This black footed trivet is shaped to hold a traditional flatiron.</p><h3>Condition</h3><p>Pre-owned with light finish wear and scattered surface oxidation, especially along the cutouts. All three feet are intact.</p><h3>Details</h3><ul><li>Marked EMIG and T-54 underneath.</li><li>Measures 8\u00bd \u00d7 4\u215c \u00d7 \u215e inches and weighs 9.1 oz.</li></ul><h3>Included</h3><p>One cast iron trivet.</p><h3>Packing &amp; Shipping</h3><p>The trivet will be wrapped and cushioned in a corrugated box. Buyer-paid calculated shipping. Returns accepted within 30 days, with buyer-paid return shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "20651"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned with light finish wear and scattered surface oxidation, especially along the cutouts. All three feet are intact."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "EMIG"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Trivet"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Cast Iron"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Z2sAAeSwenFrFWKH/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/YzMAAeSwK5JrFWKI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/JDQAAeSwKkVrFWKJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/aj0AAeSwldBrFWKK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ajQAAeSwwohrFWKL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/xpEAAeSw8kZrFWKM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Iq0AAeSwngJrFWKN/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-167",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "17.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-07T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 11,
+            "width": 7,
+            "height": 3
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 1
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "da7ecadd0370a13730f6d82aa4921b9a"
+  },
+  "payload_sha256": "8fa64dfccc8583fa5a737d1ee67d8f2d80be9c7d588e92492e3b4274ef86e29c"
+}
