@@ -1,0 +1,150 @@
+{
+  "inventory_id": "78-0003",
+  "price_disclosed": "39.95",
+  "scheduled_eastern": "2026-12-08T07:00:00-05:00",
+  "publication_label": "Tuesday, December 8, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Owner supplied the $39.95 eBay handoff with Best Offer under manual review and chose Tuesday, December 8 at 7 a.m. Eastern after disclosure.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "78-0003",
+    "product": {
+      "title": "Columbia Band Skocna Polka / Drevena Veselka Columbia E4257 10\u201d Shellac 78 RPM",
+      "categories": {
+        "primaryCategoryId": "176985"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "V+ (VJM). Both sides play through with occasional light crackle. Visible scuffs, scratches, groove wear and residue, with label wear around the spindle holes."
+      },
+      "aspects": [
+        {
+          "name": "Artist",
+          "values": [
+            "Columbia Kapela (Columbia Band)"
+          ]
+        },
+        {
+          "name": "Release Title",
+          "values": [
+            "Sko\u010dn\u00e1 polka / D\u0159ev\u011bn\u00e1 veselka (Sousedsk\u00e1)"
+          ]
+        },
+        {
+          "name": "Format",
+          "values": [
+            "Record"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Shellac"
+          ]
+        },
+        {
+          "name": "Genre",
+          "values": [
+            "Folk"
+          ]
+        },
+        {
+          "name": "Style",
+          "values": [
+            "Bohemian Dance Music"
+          ]
+        },
+        {
+          "name": "Record Label",
+          "values": [
+            "Columbia"
+          ]
+        },
+        {
+          "name": "Record Size",
+          "values": [
+            "10\""
+          ]
+        },
+        {
+          "name": "Speed",
+          "values": [
+            "78 RPM"
+          ]
+        },
+        {
+          "name": "Catalog Number",
+          "values": [
+            "E4257"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/178AAeSwqhZrF2xY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/0-sAAeSwKK1rF2xa/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/3mwAAeSwMXBrF2xb/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/3ewAAeSwrhdrF2xc/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/0~8AAeSwKK1rF2xd/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2>Columbia E4257 \u00b7 Two Bohemian dances</h2>\n<p>Hear two Bohemian dances from the Columbia Band on this green-and-gold Grafonola 78. Columbia E4257 pairs \u201cSko\u010dn\u00e1 polka\u201d with \u201cD\u0159ev\u011bn\u00e1 veselka (Sousedsk\u00e1)\u201d on one 10-inch shellac disc.</p>\n<h3>Condition</h3>\n<p>Play-tested on both sides. Both sides play through with occasional light crackle. Play grade V+ on the VJM 78 scale. Visible surface scuffs, scratches, groove wear and some residue. Both labels show wear around the spindle hole. No obvious cracks or major edge chips are visible in the photos.</p>\n<h3>Details</h3>\n<ul><li>Side A \u2014 \u201cSko\u010dn\u00e1 polka\u201d \u00b7 matrix 84930</li><li>Side B \u2014 \u201cD\u0159ev\u011bn\u00e1 veselka (Sousedsk\u00e1)\u201d \u00b7 matrix 84935</li><li>Artist credited on both labels as Columbia Kapela (Columbia Band)</li><li>Columbia Grafonola E4257 \u00b7 circa 1919 \u00b7 Bohemian instrumental dance music</li></ul>\n<h3>Included</h3>\n<p>One 10-inch shellac record.</p>\n<h3>Packing &amp; Shipping</h3>\n<p>Boxed with rigid protection for shipping. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p>\n</div>\n"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "78-0003",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "39.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-08T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 13,
+            "height": 2
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 3
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "c469d4cf02ff9397621e820491c19b86"
+  },
+  "payload_sha256": "2666a3b94b0e003130197d99a1360d75696baca562fd936af9d67641ee22144c"
+}
