@@ -1,0 +1,152 @@
+{
+  "inventory_id": "78-0047",
+  "price_disclosed": "21.95",
+  "scheduled_eastern": "2026-12-09T07:00:00-05:00",
+  "publication_label": "Wednesday, December 9, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Owner instructed to list at $21.95 with manual Best Offer review and schedule this coming Wednesday at 7 a.m.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "78-0047",
+    "product": {
+      "title": "Illinois Jacquet Bottoms Up / Ghost of a Chance Apollo 756 10\u201d Shellac 78 RPM",
+      "categories": {
+        "primaryCategoryId": "176985"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "V (VJM). Both sides play through with audible background noise. Visible scuffs, hairlines, handling marks, light haze and spindle wear. Plain paper sleeve has tears and creases."
+      },
+      "aspects": [
+        {
+          "name": "Artist",
+          "values": [
+            "Illinois Jacquet and His All Stars"
+          ]
+        },
+        {
+          "name": "Release Title",
+          "values": [
+            "Bottoms Up / Ghost of a Chance"
+          ]
+        },
+        {
+          "name": "Format",
+          "values": [
+            "Record"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Shellac"
+          ]
+        },
+        {
+          "name": "Genre",
+          "values": [
+            "Jazz"
+          ]
+        },
+        {
+          "name": "Style",
+          "values": [
+            "Swing"
+          ]
+        },
+        {
+          "name": "Record Label",
+          "values": [
+            "Apollo"
+          ]
+        },
+        {
+          "name": "Record Size",
+          "values": [
+            "10\""
+          ]
+        },
+        {
+          "name": "Speed",
+          "values": [
+            "78 RPM"
+          ]
+        },
+        {
+          "name": "Catalog Number",
+          "values": [
+            "756"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/6kUAAeSw8kZrF2~U/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/5-kAAeSwrhdrF2~V/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/6zQAAeSw4yBrF2~X/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/40oAAeSw~BJrF2~Y/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/ihEAAeSw4z9rF2~Z/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/-44AAeSwXrBrF2~b/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/60MAAeSw4yBrF2~c/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2>Illinois Jacquet and His All Stars \u00b7 Apollo 756</h2>\n<p>Illinois Jacquet\u2019s tenor sax leads this red-and-gold Apollo jazz 78, with Charles Mingus credited on bass. Apollo 756 pairs \u201cBottoms Up\u201d with \u201cGhost of a Chance.\u201d</p>\n<h3>Condition</h3><p>Play-tested on both sides. V (VJM 78 scale). Both sides play through with audible background noise. Surface scuffs, hairlines, handling marks, and light haze. Both labels are legible with light spindle wear. No obvious cracks or edge chips are visible in the photos. The plain brown paper sleeve shows creases, staining, edge tears, and seam wear.</p>\n<h3>Details</h3><ul><li>Side A \u2014 \u201cBottoms Up\u201d \u00b7 label matrix S-1113</li><li>Side B \u2014 \u201cGhost of a Chance\u201d \u00b7 label matrix S-1116</li><li>Apollo 756 \u00b7 Masterworks in Jazz \u00b7 10-inch shellac \u00b7 78 RPM</li></ul>\n<h3>Included</h3><p>One 10-inch shellac record and the plain brown paper sleeve shown.</p>\n<h3>Packing &amp; Shipping</h3><p>Boxed with rigid protection for shipping. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p>\n</div>\n"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "78-0047",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "21.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-09T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 13,
+            "height": 2
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 2
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "fef539cd9201438942abbcec48a61671"
+  },
+  "payload_sha256": "95cae55503b90dc09d334021c492691b7c67b28026f7e6584708b1fac96cec8d"
+}
