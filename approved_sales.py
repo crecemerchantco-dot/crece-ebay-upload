@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'apollo-756-78-0047': ('apollo-756-78-0047.json', '78-0047', '21.95', '2026-12-09T12:00:00Z'),
     'columbia-e4257-78-0003': ('columbia-e4257-78-0003.json', '78-0003', '39.95', '2026-12-08T12:00:00Z'),
     'woodfield-156-dec13': ('woodfield-156-dec13.json', 'MW-2026-156', '19.95', '2026-12-13T12:00:00Z'),
     'leaf-plates-404': ('leaf-plates-404.json', 'MW-2026-404', '79.95', '2026-12-12T12:00:00Z'),
