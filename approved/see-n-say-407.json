@@ -1,0 +1,126 @@
+{
+  "inventory_id": "MW-2026-407",
+  "price_disclosed": "12.95",
+  "scheduled_eastern": "2026-12-11T07:00:00-05:00",
+  "publication_label": "Friday, December 11, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Approve as written: $12.95, Best Offer with manual review, buyer-paid calculated USPS Ground Advantage, Friday December 11 at 7 a.m. Eastern, and disclosed opening sentence.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-407",
+    "product": {
+      "title": "Fisher-Price See \u2019n Say The Farmer Says B7593 Farm Animal Sounds Flip Pages",
+      "categories": {
+        "primaryCategoryId": "374"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Used. Scratches on the back and battery cover, scuffs and paint wear on white trim and molded cow. Spinner movement demonstrated; all sound selections and modes have not been verified."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Fisher-Price"
+          ]
+        },
+        {
+          "name": "MPN",
+          "values": [
+            "B7593"
+          ]
+        },
+        {
+          "name": "Year",
+          "values": [
+            "2003"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "China"
+          ]
+        },
+        {
+          "name": "Recommended Age Range",
+          "values": [
+            "18 months and up"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/LNUAAeSw-PtrGftI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/KA8AAeSw1r1rGftJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/bhYAAeSwqf5rGftK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/QuMAAeSw~OtrGftL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/acYAAeSwOFNrGftM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/KK8AAeSw0NJrGftN/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/bKsAAeSw95BrGftO/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Ip0AAeSwC1NrGftP/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2 style=\"font-size:22px;line-height:1.3;\">Fisher-Price See \u2019n Say The Farmer Says</h2>\n<p>Flip the page and pull the yellow lever to explore animal sounds, songs, and a quiz on this barn-shaped See \u2019n Say. This Fisher-Price and Mattel model B7593 has illustrated animal pages and a rotating farmer pointer.</p>\n<h3>Condition</h3>\n<p>Used with scratches on the back and battery cover and scuffs and paint wear on the white roof trim and molded cow. The lever moves and spins the pointer. Full sound and mode testing has not been verified.</p>\n<h3>Details</h3>\n<ul><li>Model B7593, marked \u00a92003 Mattel, Inc. and Made in China.</li><li>Approx. 8 \u00d7 8 \u00d7 1\u00bd in. and 1 lb 1 oz unpacked.</li><li>Requires three AA batteries.</li></ul>\n<h3>Included</h3>\n<p>One See \u2019n Say toy. Batteries and original packaging are not included.</p>\n<h3>Packing &amp; Shipping</h3>\n<p>Ships padded in a corrugated box via buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days with buyer-paid return shipping.</p>\n</div>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-407",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "12.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-11T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 10,
+            "height": 4
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "b6bc95fcf4c37e8a0a0af3df98182311"
+  },
+  "payload_sha256": "a8a392a5928a7c09e4c145c09ae341088e1c8ef8e06512121a108efd65006eb7"
+}
