@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'see-n-say-407': ('see-n-say-407.json', 'MW-2026-407', '12.95', '2026-12-11T12:00:00Z'),
     'fodeco-406': ('fodeco-406.json', 'MW-2026-406', '17.95', '2026-12-10T12:00:00Z'),
     'apollo-756-78-0047': ('apollo-756-78-0047.json', '78-0047', '21.95', '2026-12-09T12:00:00Z'),
     'columbia-e4257-78-0003': ('columbia-e4257-78-0003.json', '78-0003', '39.95', '2026-12-08T12:00:00Z'),
