@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'coach-anna-413': ('coach-anna-413.json', 'MW-2026-413', '79.95', '2026-12-15T12:00:00Z'),
     'coach-rowan-405': ('coach-rowan-405.json', 'MW-2026-405', '74.95', '2026-12-15T12:00:00Z'),
     'goodman-411': ('goodman-411.json', 'MW-2026-411', '29.95', '2026-12-13T12:00:00Z'),
     'see-n-say-407': ('see-n-say-407.json', 'MW-2026-407', '12.95', '2026-12-11T12:00:00Z'),
