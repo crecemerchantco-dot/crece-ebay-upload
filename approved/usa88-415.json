@@ -1,0 +1,122 @@
+{
+  "inventory_id": "MW-2026-415",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-16T07:00:00-05:00",
+  "publication_label": "December 16, 2026 at 7 AM Eastern",
+  "owner_instruction": "Publish tomorrow at 7 a.m. for eBay, two sets of four at disclosed price per set.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-415",
+    "product": {
+      "title": "Vintage 1988 Team USA Olympic Rings Highball Glasses Set of 4 USA 88 Tumblers",
+      "categories": {
+        "primaryCategoryId": "27291"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Excellent vintage condition. No chips or cracks. Bright red and blue graphics."
+      },
+      "aspects": [
+        {
+          "name": "Product",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Team",
+          "values": [
+            "USA"
+          ]
+        },
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multi-Color"
+          ]
+        },
+        {
+          "name": "Gender",
+          "values": [
+            "Unisex Adult"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/w7EAAeSwi9ZrIbxg/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/eoAAAeSw9HxrIbxh/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/xygAAeSwZrBrIbxi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/w7kAAeSwi9ZrIbxj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/AlUAAeSwgtprIbxk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/AHYAAeSwZKNrIbxk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/eB0AAeSwEXBrIbxl/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<h2>USA ’88 Olympic Highball Glasses</h2><p>Twin red stripes and blue Olympic rings give these USA ’88 glasses their distinctive 1980s look. Each set includes four matching clear glass tumblers with heavy bases.</p><h3>Condition</h3><p>Excellent vintage condition. No chips or cracks. Bright red and blue graphics.</p><h3>Details</h3><p>Each glass stands 5¾ inches tall and measures 3 inches across the rim and 2¾ inches across the base.</p><h3>Included</h3><p>Quantity 1 buys four glasses. Select quantity 2 for eight if both sets are available.</p><h3>Packing &amp; Shipping</h3><p>Each glass will be individually wrapped and separated for shipping. Buyer pays calculated shipping.</p>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-415",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 2
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-16T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 13,
+            "height": 11
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "beb5a1ce8614f942256b2eb0f19fb6ec"
+  },
+  "payload_sha256": "a1ec151ae54c190ba3a1198814e13a7456158eca12631cbb9d292ba34e1f7266"
+}
