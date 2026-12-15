@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'silesia-144': ('silesia-144.json', 'MW-2026-144', '79.95', '2026-12-16T12:00:00Z'),
     'usa88-415': ('usa88-415.json', 'MW-2026-415', '24.95', '2026-12-16T12:00:00Z'),
     'jolson-414': ('jolson-414.json', 'MW-2026-414', '24.95', '2026-12-14T12:00:00Z'),
     'coach-anna-413': ('coach-anna-413.json', 'MW-2026-413', '79.95', '2026-12-15T12:00:00Z'),
