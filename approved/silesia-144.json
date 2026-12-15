@@ -1,0 +1,154 @@
+{
+  "inventory_id": "MW-2026-144",
+  "price_disclosed": "79.95",
+  "scheduled_eastern": "2026-12-16T07:00:00-05:00",
+  "publication_label": "December 16, 2026 at 7 AM Eastern",
+  "owner_instruction": "Publish the lamp on eBay tomorrow at the proposed $79.95, default 7 AM Eastern.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-144",
+    "product": {
+      "title": "Antique German Floral Porcelain Oil Lamp Schlesische Silesia c1885-1896 8 Inch",
+      "categories": {
+        "primaryCategoryId": "261713"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Small chip on the underside of the foot. No cracks. Some gilding wear and metal patina. No glass chimney. Untested, for display or restoration."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Oil Lamp"
+          ]
+        },
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Porcelain"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Style",
+          "values": [
+            "Victorian"
+          ]
+        },
+        {
+          "name": "Antique",
+          "values": [
+            "Yes"
+          ]
+        },
+        {
+          "name": "Vintage",
+          "values": [
+            "Yes"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Floral"
+          ]
+        },
+        {
+          "name": "Power Source",
+          "values": [
+            "Oil"
+          ]
+        },
+        {
+          "name": "Time Period Manufactured",
+          "values": [
+            "1850-1899"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/17YAAeSweJVrIb92/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/1UIAAeSwAz9rIb93/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlg4NjQ=/z/0icAAeSwWyFrIb94/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/io0AAeSw5ItrIb96/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/1I4AAeSwQHdrIb97/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/1VAAAeSwAz9rIb97/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/hz0AAeSwZRtrIb99/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/iYwAAeSwg~RrIb9-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/DgQAAeSwUWJrIb9~/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<h2>Antique Silesian Porcelain Oil Lamp</h2><p>Pink and blue flowers follow the spiral fluting of this small white porcelain lamp. The blue crossed swords and S mark on the base suggests Schlesische Porzellanfabrik of Tiefenfurt, Silesia, circa 1885–1896.</p><h3>Condition</h3><p>Small chip on the underside of the foot. No cracks. Some gilding wear and metal patina. No glass chimney. Untested, for display or restoration. See the underside photo for the chip.</p><h3>Details</h3><p>Approximately 8 inches tall as shown with a 2¼-inch base. Scalloped gold trim, pierced brass-tone gallery and decorative wick wheel.</p><h3>Included</h3><p>One porcelain lamp with burner, gallery and wick as pictured. No chimney or fuel included.</p><h3>Packing &amp; Shipping</h3><p>Packed with cushioning around the porcelain and metal fittings. Buyer pays calculated shipping.</p>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-144",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "79.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-16T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 9,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "0e7a4a0bfb7e6e8a0379c13dddacbc95"
+  },
+  "payload_sha256": "cb4da3c8b1b7a3bee7d66c623dca388c211a1504e0dd5492421c09703c10a771"
+}
