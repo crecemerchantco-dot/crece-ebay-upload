@@ -1,0 +1,135 @@
+{
+  "inventory_id": "MW-2026-409",
+  "price_disclosed": "12.95",
+  "scheduled_eastern": "2026-12-22T07:00:00-05:00",
+  "publication_label": "Tuesday, December 22, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Approved as written after disclosure of price, wording, shipping, manual Best Offer and timing.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage, two business days handling and 30-day buyer-paid returns.",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-409",
+    "product": {
+      "title": "Norleans Japan K. Fujita Signed Fruit Still Life 8 in Decorative Plate",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2 style=\"font-size:22px;\">Norleans Japan Fruit Still Life Plate</h2><p>A red apple, green melon, and clusters of grapes stand out against the blue brushwork on this signed Norleans display plate. The front is signed K. Fujita and the underside retains its Norleans Japan foil label.</p><h3>Condition</h3><p>Visible glaze crazing on the face and underside, with scattered specks and small areas of wear and finish loss along the gold-tone rim. See the rim and glaze close-ups.</p><h3>Details</h3><p>8 inches across and \u215e inch high. Glazed ceramic with a solid gold-tone border.</p><h3>Included</h3><p>One decorative plate.</p><h3>Packing &amp; Shipping</h3><p>Wrapped with rim protection and cushioned in a rigid box. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days. Buyer pays return shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262379"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Visible glaze crazing on the face and underside, with scattered specks and small areas of wear and finish loss along the gold-tone rim. See the rim and glaze close-ups."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Norleans"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Decorative Plate"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Round"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "Japan"
+          ]
+        },
+        {
+          "name": "Theme",
+          "values": [
+            "Fruit"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/0YMAAeSw9bxrKX-F/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/e6IAAeSw5ftrKX-G/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ycgAAeSwqtVrKX-H/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/0HIAAeSwuqprKX-J/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/yX0AAeSwP1drKX-K/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/erMAAeSw7nBrKX-L/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ydMAAeSwPP9rKX-M/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/0cQAAeSw6dtrKX-O/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-409",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "12.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-22T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 12,
+            "height": 5
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "1157e108fe740be49be3b989ef595ddb"
+  },
+  "payload_sha256": "1943917aba58943c24e109f6d366994ee2f147b030ca94ba225bc8ce99f77f23"
+}
