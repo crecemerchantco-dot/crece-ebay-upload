@@ -1,0 +1,130 @@
+{
+  "inventory_id": "MW-2026-408",
+  "price_disclosed": "24.95",
+  "scheduled_eastern": "2026-12-22T07:00:00-05:00",
+  "publication_label": "Tuesday, December 22, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Approved as written after disclosure of price, manual Best Offer, calculated buyer-paid USPS Ground Advantage, opening sentence and 7 a.m. Eastern publication timing.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage. Best Offer for manual review without auto-accept or auto-decline. Two business days handling and 30-day buyer-paid returns.",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-408",
+    "product": {
+      "title": "Vintage Floral Ceramic Casserole Dish with Vented Lid and Metal Stand",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2 style=\"font-size:22px;margin:0 0 12px;\">Vintage Floral Covered Casserole</h2><p>A burgundy flower and a chrome-tone stand with ribbed black handles give this covered casserole a vintage table-ready look. The cream glazed ceramic bowl has a vented floral lid and sits in a separate metal carrier.</p><h3>Condition</h3><p>Used vintage condition. No chips found on inspection. The bowl and lid show glaze crazing and small dimple-like surface irregularities that appear to be from manufacture. There are a few small spots on the ceramic and light wear on the stand.</p><h3>Details</h3><p>About 10 inches handle to handle and 3\u00bd inches tall assembled. The underside is marked \u201cOven Proof.\u201d Current oven suitability is unverified.</p><h3>Included</h3><p>Ceramic bowl, vented floral lid and handled metal stand.</p><h3>Packing &amp; Shipping</h3><p>The three pieces will be wrapped separately and padded. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days. Buyer pays return shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262374"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Used vintage condition. No chips found on inspection. The bowl and lid show glaze crazing and small dimple-like surface irregularities that appear to be from manufacture. There are a few small spots on the ceramic and light wear on the stand."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Casserole Dish"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Cream"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Round"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Floral"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/TCwAAeSw54VrKS1m/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Ts0AAeSwOd1rKS1o/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/oqwAAeSw9RBrKS1p/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/m0UAAeSwQidrKS1r/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/TtsAAeSwOd1rKS1s/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/xfAAAeSwCpJrKS1t/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/m7YAAeSw4btrKS1u/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/nPkAAeSw7whrKS1w/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/Td0AAeSw5ftrKS1z/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-408",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "24.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-22T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 15,
+            "width": 15,
+            "height": 10
+          },
+          "packageWeight": {
+            "majorUnit": 5,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "b4578744436c896d5b6d557af5afbedf"
+  },
+  "payload_sha256": "087a1f505e906c95c06ad11e05edaa14b048a9da06bd455e640665bf960da590"
+}
