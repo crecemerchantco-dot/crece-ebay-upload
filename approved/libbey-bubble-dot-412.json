@@ -1,0 +1,126 @@
+{
+  "inventory_id": "MW-2026-412",
+  "price_disclosed": "14.95",
+  "scheduled_eastern": "2026-12-22T07:00:00-05:00",
+  "publication_label": "Tuesday, December 22, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Tuesday, December 22 at 7 a.m. Eastern, in reply to the $14.95 proposal with manual Best Offer, calculated buyer-paid shipping, and the displayed opening sentence.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-412",
+    "product": {
+      "title": "Set of 4 Libbey Clear Bubble Dot Rocks Glasses Likely Awa 3\u00be in",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2 style=\"font-size:22px;margin:0 0 12px;\">Clear Bubble Dot Rocks Glasses, Set of Four</h2>\n<p>Raised bubble dots give these four clear rocks glasses a textured grip and a playful look. The pattern and dimensions match Libbey\u2019s Awa double old fashioned glasses.</p>\n<h3>Condition</h3><p>Pre-owned with light signs of use. All four are free of chips and cracks. A small dark mark is visible near one base.</p>\n<h3>Details</h3><ul><li>Each glass is 3\u00be inches tall, with a 3\u00bd-inch rim and a 2\u215e-inch base.</li><li>Clear glass with thick bases and rows of raised dots.</li></ul>\n<h3>Included</h3><p>Four matching rocks glasses.</p>\n<h3>Packing &amp; Shipping</h3><p>Each glass will be wrapped individually and separated by dividers in a cushioned carton. Buyer-paid calculated shipping. Returns accepted within 30 days, with return shipping paid by the buyer.</p>\n</div>",
+      "categories": {
+        "primaryCategoryId": "262360"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned with light signs of use. No chips or cracks on any glass. Small dark mark near one base."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Libbey"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Rocks Glass"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Clear"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Glass"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "Four-Piece"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/SsIAAeSw0B5rKdyg/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/Oe0AAeSwBC5rKdyh/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/lzwAAeSwrPdrKdyi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/L2EAAeSwB~trKdyi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/S3YAAeSw2ehrKdyj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/OucAAeSwuCFrKdyk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/O74AAeSwrCVrKdyl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/OTYwWDcyMA==/z/PMQAAeSwuw5rKdyl/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-412",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "14.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-22T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 12,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 5,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "7e0bc789f9bbded6b2734406062d13fe"
+  },
+  "payload_sha256": "b1874602b8df02f7b09f8a6ad429d596cf9f46697ab35781ed3bdfe2c0814507"
+}
