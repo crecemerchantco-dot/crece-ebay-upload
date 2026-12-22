@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'libbey-bubble-dot-412': ('libbey-bubble-dot-412.json', 'MW-2026-412', '14.95', '2026-12-22T12:00:00Z'),
     'norleans-plate-409': ('norleans-plate-409.json', 'MW-2026-409', '12.95', '2026-12-22T12:00:00Z'),
     'oxford-plate-410': ('oxford-plate-410.json', 'MW-2026-410', '7.95', '2026-12-23T12:00:00Z'),
     'floral-casserole-408': ('floral-casserole-408.json', 'MW-2026-408', '24.95', '2026-12-22T12:00:00Z'),
