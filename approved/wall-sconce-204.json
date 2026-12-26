@@ -1,0 +1,146 @@
+{
+  "inventory_id": "MW-2026-204",
+  "price_disclosed": "29.95",
+  "scheduled_eastern": "2026-12-26T07:00:00-05:00",
+  "publication_label": "Saturday, December 26, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Owner chose Facebook now and eBay Saturday, December 26 at 7 a.m. Eastern in reply to the displayed opening sentence, proposed $29.95 eBay price with manual Best Offer and buyer-paid calculated shipping.",
+  "shipping_description": "Buyer-paid calculated UPS Ground, two business days handling and 30-day buyer-paid returns.",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-204",
+    "product": {
+      "title": "French Country 3-Candle Wall Sconce Ivory Metal Teardrop Drops 22 in",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>French Country Three-Candle Wall Sconce</h2><p>Clear teardrop pendants catch the light against the distressed ivory scrollwork on this three-candle wall sconce. This wall-mounted painted metal holder features three shallow candle cups, acanthus-style leaves, an openwork medallion and a rear keyhole hanger.</p><h3>Condition</h3><p>Preowned with a distressed ivory finish and visible scuffs and scratches, especially on the candle cups. Please see close-up photos.</p><h3>Details</h3><ul><li>22 inches high × 15 inches wide × 4½ inches deep.</li><li>Weighs 1 lb 8 oz unpacked.</li><li>Maker, age and pendant material are unverified.</li></ul><h3>Included</h3><p>One wall sconce with the clear pendants shown.</p><h3>Packing &amp; Shipping</h3><p>The pendants will be individually cushioned and the metal frame braced in a sturdy carton. Buyer-paid calculated shipping. Returns accepted within 30 days with buyer-paid return shipping.</p></div>",
+      "categories": {
+        "primaryCategoryId": "16102"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Preowned with a distressed ivory finish and visible scuffs and scratches, especially on the candle cups. Please see close-up photos."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Sconce"
+          ]
+        },
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Metal"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Ivory"
+          ]
+        },
+        {
+          "name": "Mounting",
+          "values": [
+            "Wall Mounted"
+          ]
+        },
+        {
+          "name": "Finish",
+          "values": [
+            "Distressed"
+          ]
+        },
+        {
+          "name": "Item Height",
+          "values": [
+            "22 in"
+          ]
+        },
+        {
+          "name": "Item Width",
+          "values": [
+            "15 in"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/QH8AAeSwyXZrLzMW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTU0/z/nbsAAeSwHc9rLzMY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/ObkAAeSwSuxrLzMZ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/Qn0AAeSwa9lrLzMa/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/PcAAAeSw~yprLzMb/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/n50AAeSwsIZrLzMc/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/QTIAAeSwr0NrLzMd/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/nVsAAeSwWPxrLzMe/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/nb8AAeSwo~9rLzMf/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/WIQAAeSwbI1rLzMg/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-204",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "29.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-26T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364950018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 26,
+            "width": 19,
+            "height": 8
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "a566045e807693375f8529b8da1ccca6"
+  },
+  "payload_sha256": "cebb5ccad2cdf4657e3398fbe766c80f886b77fd81f61d90151dd3215d7b906f"
+}
