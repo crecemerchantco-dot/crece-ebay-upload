@@ -1,0 +1,120 @@
+{
+  "inventory_id": "MW-2026-440",
+  "price_disclosed": "16.95",
+  "scheduled_eastern": "2027-01-03T07:00:00-05:00",
+  "publication_label": "Sunday, January 3, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved 16.95 with manual Best Offer, buyer-paid calculated shipping, and Sunday, January 3, 2027 at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-440",
+    "product": {
+      "title": "Retro Kitchen Print Tray with Woven Wicker Rim Kettle Cherries 12 x 8",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Retro Kitchen Print Tray with Woven Wicker Rim Kettle Cherries 12 x 8</h2><p>A blue kettle, cherries, and kitchen utensils give this woven-rim tray a retro look.</p><h3>Condition</h3><p>Pre-owned. Spots and discoloration on the print, wear to the woven rim with some loose or split ends, and small scuffed or lifted areas near the base edge.</p><h3>Details</h3><p>Shallow rectangular tray with a braided rim and textured kitchen print. Approx. 12 \u00d7 8 in.</p><h3>Included</h3><p>One item as pictured.</p><h3>Packing &amp; Shipping</h3><p>Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "45505"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Spots and discoloration on the print, wear to the woven rim with some loose or split ends, and small scuffed or lifted areas near the base edge."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Serving Tray"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Rectangle"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Wicker"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/xoMAAeSw3TtrMUn-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/gM0AAeSwp1ZrMUn~/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/xIMAAeSw4qVrMUoA/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/jHgAAeSwCWlrMUoB/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/ilEAAeSwr0NrMUoC/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-440",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "16.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 14,
+            "width": 10,
+            "height": 3
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 4
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "03df99e6a7527ee1c572d5bc7d5673e8"
+  },
+  "payload_sha256": "944451cfb9536a5da63734a9de5680c0ea324628b60e11530716dc73310e247c"
+}
