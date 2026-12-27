@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'megababe-dust-puff-436': ('megababe-dust-puff-436.json', 'MW-2026-436', '8.95', '2026-12-28T12:00:00Z'),
     'blush-infinity-scarf-434': ('blush-infinity-scarf-434.json', 'MW-2026-434', '11.95', '2026-12-27T12:00:00Z'),
     'wall-sconce-204': ('wall-sconce-204.json', 'MW-2026-204', '29.95', '2026-12-26T12:00:00Z'),
     'floral-clip-205': ('floral-clip-205.json', 'MW-2026-205', '19.95', '2026-12-25T12:00:00Z'),
