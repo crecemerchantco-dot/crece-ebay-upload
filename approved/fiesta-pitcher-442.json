@@ -1,0 +1,121 @@
+{
+  "inventory_id": "MW-2026-442",
+  "price_disclosed": "29.95",
+  "scheduled_eastern": "2027-01-01T07:00:00-05:00",
+  "publication_label": "Friday, January 1, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved 29.95 with manual Best Offer, buyer-paid calculated shipping, and Friday, January 1, 2027 at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated UPS Ground",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-442",
+    "product": {
+      "title": "Fiesta Large Pink Disk Pitcher Likely Rose Homer Laughlin Made in USA",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Fiesta Large Pink Disk Pitcher Likely Rose Homer Laughlin Made in USA</h2><p>Glossy pink glaze brings out the concentric rings on this classic Fiesta disk pitcher.</p><h3>Condition</h3><p>Pre-owned. Wear and discoloration on the unglazed foot, small edge nicks or rough spots, and minor surface marks and glaze specks.</p><h3>Details</h3><p>Marked Fiesta and Made in U.S.A. on the base. About 7 in tall. The pink glaze appears to be Rose. Large disk shape with integrated handle and ice-guard spout.</p><h3>Included</h3><p>One item as pictured.</p><h3>Packing &amp; Shipping</h3><p>Buyer-paid calculated UPS Ground. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262376"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Wear and discoloration on the unglazed foot, small edge nicks or rough spots, and minor surface marks and glaze specks."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Fiesta"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Pitcher"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Pink"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "United States"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/gyEAAeSwiGprMUlx/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/hucAAeSwdRdrMUly/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/gnIAAeSw3EFrMUlz/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/v9EAAeSwE3RrMUl1/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/hccAAeSwmBNrMUl2/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/waEAAeSwD9drMUl3/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-442",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "29.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-01T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364950018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 14,
+            "width": 11,
+            "height": 13
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "a2ba729646ae8556d61ebb07b80f05de"
+  },
+  "payload_sha256": "8ff563ba3bf87a1ebf3746b7ba9613cbbf471776fc6ab84c66e14753d18c5b45"
+}
