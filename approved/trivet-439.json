@@ -1,0 +1,114 @@
+{
+  "inventory_id": "MW-2026-439",
+  "price_disclosed": "8.95",
+  "scheduled_eastern": "2027-01-02T07:00:00-05:00",
+  "publication_label": "Saturday, January 2, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved 8.95 with manual Best Offer, buyer-paid calculated shipping, and Saturday, January 2, 2027 at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-439",
+    "product": {
+      "title": "Flower-Shaped Crocheted Metal-Lid Trivet Green Mustard Cream 8 In",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Flower-Shaped Crocheted Metal-Lid Trivet Green Mustard Cream 8 In</h2><p>Seven crocheted circles in mustard, green, and cream form a flower-shaped trivet.</p><h3>Condition</h3><p>Pre-owned. Loose and frayed yarn at several joins, an unraveled spot exposing metal, and some discoloration.</p><h3>Details</h3><p>Seven connected metal lids covered in crochet. Approx. 8 \u00d7 7\u00bc in. Heat resistance is unverified.</p><h3>Included</h3><p>One item as pictured.</p><h3>Packing &amp; Shipping</h3><p>Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "32886"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Loose and frayed yarn at several joins, an unraveled spot exposing metal, and some discoloration."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Trivet"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Metal"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Multicolor"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/e28AAeSw9KVrMUmt/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/iBkAAeSw-qhrMUmu/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/wrsAAeSwrzxrMUmv/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/v4kAAeSwWPxrMUmw/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/hYEAAeSwyXZrMUmy/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-439",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "8.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-02T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 9,
+            "height": 2
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "e01af49cda41886df50d639845ccb9ba"
+  },
+  "payload_sha256": "336d0de5c269fe907d691b684806688901a3be3a1e6b7861b48aa3d0bad74dc4"
+}
