@@ -1,0 +1,110 @@
+{
+  "inventory_id": "MW-2026-436",
+  "price_disclosed": "8.95",
+  "scheduled_eastern": "2026-12-28T07:00:00-05:00",
+  "publication_label": "Monday, December 28, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Monday December 28",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-436",
+    "product": {
+      "title": "Megababe Dust Puff Jumbo Body Powder Applicator 6 x 3 in New Unopened",
+      "categories": {
+        "primaryCategoryId": "159806"
+      },
+      "itemCondition": {
+        "conditionId": "1000"
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Megababe"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Powder Puff"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "China"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/QqkAAeSwt6xrMIg4/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/RZAAAeSwMqVrMIg5/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/iX4AAeSwRwdrMIg6/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ijcAAeSwbqhrMIg7/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/h0EAAeSwWPxrMIg8/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\">\n<h2 style=\"font-size:22px;line-height:1.3;margin:0 0 12px;\">Megababe Dust Puff</h2>\n<p>This jumbo fleece puff has a hand strap for easy, even application of body powder. The Megababe Dust Puff comes in its original round storage box.</p>\n<h3 style=\"font-size:18px;margin:20px 0 8px;\">Condition</h3>\n<p>New and unopened. The retail box has light scuffs and minor creasing, as shown in the photos.</p>\n<h3 style=\"font-size:18px;margin:20px 0 8px;\">Details</h3>\n<ul><li>6 \u00d7 3 inches, as marked on the package.</li><li>Polar fleece with a hand strap. Hand wash and lay flat to dry.</li></ul>\n<h3 style=\"font-size:18px;margin:20px 0 8px;\">Included</h3>\n<p>One puff in the original box. Body powder sold separately.</p>\n<h3 style=\"font-size:18px;margin:20px 0 8px;\">Packing &amp; Shipping</h3>\n<p>The retail box will be cushioned inside a corrugated shipping box. Buyer-paid calculated USPS Ground Advantage shipping. Returns accepted within 30 days, with return postage paid by the buyer.</p>\n</div>\n"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-436",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "8.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-28T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 9,
+            "width": 9,
+            "height": 6
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 13
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "56f825c467ac9943c7adcf3a9399ea1d"
+  },
+  "payload_sha256": "30889bb01a35b6fb99f7042400c7f71f0aca30fe7d54627d55af9cc4c545ea38"
+}
