@@ -1,0 +1,155 @@
+{
+  "inventory_id": "MW-2026-438",
+  "price_disclosed": "19.95",
+  "scheduled_eastern": "2026-12-31T07:00:00-05:00",
+  "publication_label": "Thursday, December 31, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt directly requested $19.95 with Best Offer and buyer-paid Media Mail, Thursday at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid USPS Media Mail",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-438",
+    "product": {
+      "title": "George Gershwin's Song Book 1941 Revised Edition Piano Voice Hardcover",
+      "categories": {
+        "primaryCategoryId": "261186"
+      },
+      "itemCondition": {
+        "conditionId": "6000",
+        "conditionDescription": "The rear spine joint is split in places, the foot of the spine is frayed and lifting, and the boards and corners are rubbed. The photographed pages show age toning. No dust jacket is included. Page-by-page completeness and binding stability have not been verified."
+      },
+      "aspects": [
+        {
+          "name": "Author",
+          "values": [
+            "George Gershwin"
+          ]
+        },
+        {
+          "name": "Book Title",
+          "values": [
+            "George Gershwin's Song-book"
+          ]
+        },
+        {
+          "name": "Language",
+          "values": [
+            "English"
+          ]
+        },
+        {
+          "name": "Topic",
+          "values": [
+            "Music"
+          ]
+        },
+        {
+          "name": "Publisher",
+          "values": [
+            "Simon & Schuster"
+          ]
+        },
+        {
+          "name": "Format",
+          "values": [
+            "Hardcover"
+          ]
+        },
+        {
+          "name": "Publication Year",
+          "values": [
+            "1941"
+          ]
+        },
+        {
+          "name": "Edition",
+          "values": [
+            "Revised Edition"
+          ]
+        },
+        {
+          "name": "Signed",
+          "values": [
+            "No"
+          ]
+        },
+        {
+          "name": "Vintage",
+          "values": [
+            "Yes"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "United States"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/bq4AAeSwiGprMUTk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/ZmwAAeSwqxhrMUTl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/Y1UAAeSwt6xrMUTm/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/Zq4AAeSwyPdrMUTo/$_57.JPG?set_id=8800005007"
+      ],
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px\"><h2>George Gershwin\u2019s Song-book</h2><p>Play \u201cI Got Rhythm,\u201d \u201cFascinating Rhythm,\u201d and other Gershwin standards from this 1941 hardcover songbook. This Simon &amp; Schuster revised edition features special piano arrangements edited by Herman Wasserman.</p><h3>Condition</h3><p>Acceptable vintage condition. The rear spine joint is split in places, the foot of the spine is frayed and lifting, and the boards and corners are rubbed. The photographed pages show age toning. No dust jacket is included. Page-by-page completeness and binding stability have not been verified.</p><h3>Details</h3><ul><li>1941 revised edition with 18 songs listed in the contents.</li><li>Approx. 12 \u00d7 9\u00bc inches. The signature on the cover is a facsimile.</li></ul><h3>Included</h3><p>One hardcover songbook as pictured.</p><h3>Packing &amp; Shipping</h3><p>Packed flat in a rigid corrugated mailer with the corners and spine protected. Buyer-paid USPS Media Mail. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>"
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-438",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "19.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-31T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364951018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 14,
+            "width": 11,
+            "height": 2
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 5
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "82c1b7f50b72876e9bcfb679905d5361"
+  },
+  "payload_sha256": "ac9eaea4b1d3161c33ce299df64d28b1cf196c972fd99bf41484a0dfbd186aad"
+}
