@@ -1,0 +1,125 @@
+{
+  "inventory_id": "MW-2026-441",
+  "price_disclosed": "7.95",
+  "scheduled_eastern": "2027-01-04T07:00:00-05:00",
+  "publication_label": "Monday, January 4, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved 7.95 with manual Best Offer, buyer-paid calculated shipping, and Monday, January 4, 2027 at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-441",
+    "product": {
+      "title": "Gold Tone Mistletoe Style Wreath Ornament Faux Pearl Berries 6 In",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Gold Tone Mistletoe Style Wreath Ornament Faux Pearl Berries 6 In</h2><p>Gold-tone leaves and pearl-like berries circle this small wire wreath ornament.</p><h3>Condition</h3><p>Pre-owned. Mottled finish with small dark marks on some beads.</p><h3>Details</h3><p>Approx. 6 in across. Gold-tone metal wire, pearl-like beads, white snow-like flecks and hanging loop.</p><h3>Included</h3><p>One item as pictured.</p><h3>Packing &amp; Shipping</h3><p>Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "77988"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Mottled finish with small dark marks on some beads."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Ornament"
+          ]
+        },
+        {
+          "name": "Occasion",
+          "values": [
+            "Christmas"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Gold"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Metal"
+          ]
+        },
+        {
+          "name": "Theme",
+          "values": [
+            "Mistletoe"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/gVEAAeSwmhRrMUoI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/gdAAAeSwxiZrMUoJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/imkAAeSwr0NrMUoL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/xzUAAeSw6INrMUoM/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-441",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "7.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-04T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 8,
+            "width": 8,
+            "height": 3
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 7
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "546cd969a5c742a362487594cacf9efe"
+  },
+  "payload_sha256": "7bb640392ca38273f7096adc5417b1dc93d7911e271d30050f481e86ecde7ae6"
+}
