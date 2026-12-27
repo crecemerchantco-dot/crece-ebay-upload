@@ -17,6 +17,10 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'trivet-439': ('trivet-439.json', 'MW-2026-439', '8.95', '2027-01-02T12:00:00Z'),
+    'kitchen-tray-440': ('kitchen-tray-440.json', 'MW-2026-440', '16.95', '2027-01-03T12:00:00Z'),
+    'mistletoe-441': ('mistletoe-441.json', 'MW-2026-441', '7.95', '2027-01-04T12:00:00Z'),
+    'fiesta-pitcher-442': ('fiesta-pitcher-442.json', 'MW-2026-442', '29.95', '2027-01-01T12:00:00Z'),
     'gershwin-songbook-438': ('gershwin-songbook-438.json', 'MW-2026-438', '19.95', '2026-12-31T12:00:00Z'),
     'megababe-dust-puff-436': ('megababe-dust-puff-436.json', 'MW-2026-436', '8.95', '2026-12-28T12:00:00Z'),
     'blush-infinity-scarf-434': ('blush-infinity-scarf-434.json', 'MW-2026-434', '11.95', '2026-12-27T12:00:00Z'),
