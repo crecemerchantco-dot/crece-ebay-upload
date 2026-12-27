@@ -1,0 +1,160 @@
+{
+  "inventory_id": "MW-2026-434",
+  "price_disclosed": "11.95",
+  "scheduled_eastern": "2026-12-27T07:00:00-05:00",
+  "publication_label": "Sunday, December 27, 2026 at 7:00 a.m. Eastern",
+  "owner_instruction": "Yes, go ahead and list the scarf on eBay tomorrow at 7 a.m. Eastern for $11.95 with Best Offer and buyer-paid shipping. Use the draft and the mannequin photo first.",
+  "shipping_description": "plus buyer-paid calculated USPS Ground Advantage shipping",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-434",
+    "product": {
+      "title": "Blush Pink Plush Floral Infinity Scarf 58 Inch Loop",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;text-align:left;color:#222;\"><h2 style=\"font-size:19px;margin:0 0 10px;\">Blush Pink Plush Floral Infinity Scarf</h2><p>Tiny mauve floral sprigs give this soft blush infinity scarf a subtle pattern that pairs easily with a winter coat. The continuous loop is made of plush polyester and can be worn long or doubled around the neck.</p><p><strong>Condition</strong><br>Pre-owned. See the photos for a close look at the fabric and care label.</p><p><strong>Details</strong></p><ul><li>Approximately 7 inches wide and 58 inches around, with about a 28-inch drop when hung.</li><li>Pale blush with a muted mauve floral pattern.</li><li>100% polyester. Made in China. Hand wash cold per the care label.</li></ul><p><strong>Included</strong><br>One infinity scarf.</p><p><strong>Packing &amp; Shipping</strong><br>Ships folded in a protective inner bag and mailer via USPS Ground Advantage.</p></div>",
+      "categories": {
+        "primaryCategoryId": "45238"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned. See the photos for a close look at the fabric and care label."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Unbranded"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Scarf"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Pink"
+          ]
+        },
+        {
+          "name": "Department",
+          "values": [
+            "Women"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Polyester"
+          ]
+        },
+        {
+          "name": "Style",
+          "values": [
+            "Infinity Scarf"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Floral"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "China"
+          ]
+        },
+        {
+          "name": "Garment Care",
+          "values": [
+            "Hand Wash Only"
+          ]
+        },
+        {
+          "name": "Item Width",
+          "values": [
+            "7 in"
+          ]
+        },
+        {
+          "name": "Item Length",
+          "values": [
+            "58 in"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/SnEAAeSwRwdrMHwg/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/SnAAAeSwiOprMHwh/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/BmoAAeSwOY9rMHwi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/B~MAAeSwQi5rMHwj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/TaAAAeSwsIZrMHwl/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/B~YAAeSwQi5rMHwm/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-434",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "11.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2026-12-27T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 8,
+            "height": 2
+          },
+          "packageWeight": {
+            "majorUnit": 0,
+            "minorUnit": 8
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "options": {
+      "operationMode": "EXECUTE"
+    },
+    "idempotencyKey": "8e1f243c0340ea8856f4559221cabc92"
+  },
+  "payload_sha256": "4a22db23067ab66af7755af7addcf5411154531282c96486f8053d01049d4559"
+}
