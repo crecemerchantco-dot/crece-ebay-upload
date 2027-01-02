@@ -17,6 +17,8 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'duck-hunter-2027-003': ('duck-hunter-2027-003.json', 'MW-2027-003', '59.95', '2027-01-05T12:00:00Z'),
+    'gingerbread-vendor-2027-004': ('gingerbread-vendor-2027-004.json', 'MW-2027-004', '39.95', '2027-01-05T12:00:00Z'),
     'floral-frame-2027-002': ('floral-frame-2027-002.json', 'MW-2027-002', '32.95', '2027-01-04T12:00:00Z'),
     'beethoven-wagner-2027-001': ('beethoven-wagner-2027-001.json', 'MW-2027-001', '44.95', '2027-01-03T12:00:00Z'),
     'dansk-mugs-450': ('dansk-mugs-450.json', 'MW-2026-450', '21.95', '2027-01-02T12:00:00Z'),
