@@ -1,0 +1,132 @@
+{
+  "inventory_id": "MW-2027-001",
+  "price_disclosed": "44.95",
+  "scheduled_eastern": "2027-01-03T07:00:00-05:00",
+  "publication_label": "Sunday, January 3, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved the pair at $44.95 on eBay and the previously disclosed copy and settings, and requested eBay publication on Sunday. The standing time for a day without an indicated hour is 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2027-001",
+    "product": {
+      "title": "Vintage Beethoven & Wagner Framed Portrait Prints Pair Dark Wood Classical Music",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2 style=\"font-size:22px;line-height:1.3;margin:0 0 12px;\">Beethoven &amp; Wagner Framed Portrait Prints</h2><p>Two gold-bordered portraits in matching dark wood frames make a handsome pair above a piano or on a study wall. The color prints depict Ludwig van Beethoven and Richard Wagner under glass, with each composer\u2019s surname printed below his portrait.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Condition</h3><p>Both frames show scratches, finish loss, and small edge and corner chips. There are small marks visible in the portrait areas, and the hanging wires are frayed. See photos of the fronts and backs.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Details</h3><p>Each frame measures approximately 8\u00bd inches high by 6 inches wide and \u00be inch deep. Publisher and date are unknown.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Included</h3><p>Both framed prints pictured.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Packing &amp; Shipping</h3><p>Each frame will be wrapped separately, with rigid protection over the glass and padding at the corners. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "360"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Both frames show scratches, finish loss, and small edge and corner chips. There are small marks visible in the portrait areas, and the hanging wires are frayed. See photos of the fronts and backs."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Print"
+          ]
+        },
+        {
+          "name": "Theme",
+          "values": [
+            "Art",
+            "Music"
+          ]
+        },
+        {
+          "name": "Subject",
+          "values": [
+            "Ludwig van Beethoven",
+            "Richard Wagner"
+          ]
+        },
+        {
+          "name": "Framing",
+          "values": [
+            "Framed"
+          ]
+        },
+        {
+          "name": "Image Orientation",
+          "values": [
+            "Portrait"
+          ]
+        },
+        {
+          "name": "Unit of Sale",
+          "values": [
+            "Set"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/kv8AAeSwt6xrOEqg/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/KbAAAeSwkSNrOEqh/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ttgAAeSwbI1rOEqi/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/5UMAAeSwiGprOEqj/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ttkAAeSwbI1rOEqk/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/l-UAAeSwHoprOEql/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/L6UAAeSwsIZrOEqm/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/6boAAeSwa9lrOEqn/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/5ZcAAeSwyydrOEqo/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2027-001",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "44.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-03T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 11,
+            "height": 7
+          },
+          "packageWeight": {
+            "majorUnit": 2,
+            "minorUnit": 0
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "a6f9d3f8088c7c4183bf563b16a351e7"
+  },
+  "payload_sha256": "e00762b4603ade6951376bf71d9d0f461d03a0a4d37190523b6ec02aacfc1ecf"
+}
