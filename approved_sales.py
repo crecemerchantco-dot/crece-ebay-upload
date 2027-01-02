@@ -17,6 +17,7 @@ from resale_workflow import find_existing, check_observed
 from listing_terms import selected_policies
 
 APPROVED = {
+    'beethoven-wagner-2027-001': ('beethoven-wagner-2027-001.json', 'MW-2027-001', '44.95', '2027-01-03T12:00:00Z'),
     'dansk-mugs-450': ('dansk-mugs-450.json', 'MW-2026-450', '21.95', '2027-01-02T12:00:00Z'),
     'trivet-439': ('trivet-439.json', 'MW-2026-439', '8.95', '2027-01-02T12:00:00Z'),
     'kitchen-tray-440': ('kitchen-tray-440.json', 'MW-2026-440', '16.95', '2027-01-03T12:00:00Z'),
