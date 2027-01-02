@@ -1,0 +1,123 @@
+{
+  "inventory_id": "MW-2027-003",
+  "price_disclosed": "59.95",
+  "scheduled_eastern": "2027-01-05T07:00:00-05:00",
+  "publication_label": "Tuesday, January 5, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt confirmed the higher price for the duck hunter and approved Tuesday at 7 a.m. Eastern, with buyer-paid shipping and Best Offer for manual review.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2027-003",
+    "product": {
+      "title": "Vintage Expertic Erzgebirge Duck Hunter Wood Incense Smoker GDR with Base",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Expertic East German Duck Hunter Incense Smoker</h2><p>A feathered green hat and a miniature duck hanging from a cord give this East German wooden smoker its character. The wooden figure has a removable footed base with a metal cone cup.</p><h3>Condition</h3><p>Chipped paint on hat and frayed feather. One hanging duck remains. The pipe and perched bird visible on matching examples are absent. Removable footed base, metal cone cup and Expertic GDR label are present. Incense function untested. See photos.</p><h3>Details</h3><p>Base labeled \u201cErzgebirgische Volkskunst,\u201d \u201cexpertic,\u201d and \u201cMade in German Democratic Republic.\u201d The wooden figure is about 7\u00bd inches tall with the base, excluding the feather. The exact year and workshop are unknown.</p><h3>Included</h3><p>One duck hunter figure with its removable base and metal cone cup, as pictured.</p><h3>Packing &amp; Shipping</h3><p>The base will be wrapped separately, with clearance around the feather, duck and other projecting details. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "78000"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Chipped paint on hat and frayed feather. One hanging duck remains. The pipe and perched bird visible on matching examples are absent. Removable footed base, metal cone cup and Expertic GDR label are present. Incense function untested."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Incense Smokers"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Wood"
+          ]
+        },
+        {
+          "name": "Subject",
+          "values": [
+            "Duck Hunter"
+          ]
+        },
+        {
+          "name": "Features",
+          "values": [
+            "Vintage"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "Germany"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/nesAAeSw9e1rOFMS/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ncQAAeSwxiZrOFMT/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/oZkAAeSwJv5rOFMU/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ODwAAeSwwaNrOFMV/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTE1MlgxNTM2/z/OHMAAeSwh8ZrOFMW/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/834AAeSwE5BrOFMX/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/oasAAeSwp1ZrOFMY/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/4l8AAeSwENlrOFMa/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2027-003",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "59.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-05T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 13,
+            "width": 9,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 7
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "baed6c108b4590c87720fbdd96d2966f"
+  },
+  "payload_sha256": "ca5f0fe7d1403428ce23526cc012ad2cd18dc12c5bfb6c3218823708977da1fb"
+}
