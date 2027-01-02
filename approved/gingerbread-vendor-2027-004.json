@@ -1,0 +1,116 @@
+{
+  "inventory_id": "MW-2027-004",
+  "price_disclosed": "39.95",
+  "scheduled_eastern": "2027-01-05T07:00:00-05:00",
+  "publication_label": "Tuesday, January 5, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt confirmed the lower price for the gingerbread vendor and approved Tuesday at 7 a.m. Eastern, with buyer-paid shipping and Best Offer for manual review.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2027-004",
+    "product": {
+      "title": "Vintage Erzgebirge Style Gingerbread Vendor Wood Smoker Figure Missing Base",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2>Gingerbread Vendor Wooden Smoker Figure</h2><p>A tiny gingerbread figure and heart decorate the tray on this wooden market vendor. The turned wooden figure has a pipe and a tray suspended from straps.</p><h3>Condition</h3><p>Removable footed base and metal cone cup are missing. A larger cookie panel visible on a matching example is absent. The remaining tray shows foil and surface wear. Offered for display or restoration. See photos.</p><h3>Details</h3><p>Vintage Erzgebirge-style market vendor. The maker and exact date are unknown.</p><h3>Included</h3><p>One figure with its attached pipe and tray, as pictured.</p><h3>Packing &amp; Shipping</h3><p>The pipe and tray will be protected with clearance around them. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "78000"
+      },
+      "itemCondition": {
+        "conditionId": "7000",
+        "conditionDescription": "Removable footed base and metal cone cup are missing. A larger cookie panel visible on a matching example is absent. The remaining tray shows foil and surface wear. Offered for display or restoration."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Incense Smokers"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Wood"
+          ]
+        },
+        {
+          "name": "Subject",
+          "values": [
+            "Gingerbread Vendor"
+          ]
+        },
+        {
+          "name": "Features",
+          "values": [
+            "Vintage"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/N0YAAeSw9g5rOFNH/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/NxAAAeSwo~9rOFNI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/oxMAAeSwSuxrOFNK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/8-EAAeSwE5BrOFNK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/OU0AAeSwXdlrOFNL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/NxQAAeSwo~9rOFNM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/odoAAeSwtkdrOFNN/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2027-004",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "39.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-05T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 11,
+            "width": 9,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 5
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "0e706e92b71f93d1becd188d634bb27c"
+  },
+  "payload_sha256": "52eea96883664954f691b734c32e41ad5b1048c822bdca34a3cd205ca5ab0e4b"
+}
