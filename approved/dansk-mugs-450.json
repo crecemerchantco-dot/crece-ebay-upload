@@ -1,0 +1,134 @@
+{
+  "inventory_id": "MW-2026-450",
+  "price_disclosed": "21.95",
+  "scheduled_eastern": "2027-01-02T07:00:00-05:00",
+  "publication_label": "Saturday, January 2, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt replied Approved to the disclosed price, opening sentence, manual Best Offer without automatic thresholds, buyer-paid calculated shipping, and January 2 at 7 a.m. Eastern.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2026-450",
+    "product": {
+      "title": "Dansk Bistro Christianshavn Blue Coffee Mugs Set of 3 Portugal",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2 style=\"font-size:22px;\">Dansk Bistro Christianshavn Blue Coffee Mugs Set of 3 Portugal</h2><p>A slim navy rim gives these three white Dansk mugs a clean bistro look. This is a matching set of Dansk Bistro Christianshavn Blue mugs made in Portugal.</p><h3>Condition</h3><p>Pre-owned. The underside foot rings show wear and discoloration. One mug has a small irregular spot on its foot ring, and one base stamp is faded. See the underside photos.</p><h3>Details</h3><ul><li>Glazed ceramic with a navy rim.</li><li>Each mug is 4 inches tall, 2\u215e inches across the rim, and 4 inches across including the handle.</li><li>Dansk Bistro backstamp marked NR/Portugal and Microwave Safe.</li></ul><h3>Included</h3><p>Three matching mugs as pictured.</p><h3>Packing &amp; Shipping</h3><p>Each mug will be wrapped separately with its handle protected. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "262378"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Pre-owned. The underside foot rings show wear and discoloration. One mug has a small irregular spot on its foot ring, and one base stamp is faded. See the underside photos."
+      },
+      "aspects": [
+        {
+          "name": "Brand",
+          "values": [
+            "Dansk"
+          ]
+        },
+        {
+          "name": "Type",
+          "values": [
+            "Coffee Mug"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "White"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Ceramic"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Christianshavn Blue"
+          ]
+        },
+        {
+          "name": "Country of Origin",
+          "values": [
+            "Portugal"
+          ]
+        },
+        {
+          "name": "Number of Items in Set",
+          "values": [
+            "Three-Piece"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/44QAAeSwJrhrOEZH/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/320AAeSwr0NrOEZI/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/KacAAeSwmFhrOEZJ/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/I9gAAeSwbqhrOEZK/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/4tkAAeSwmBNrOEZL/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/j5AAAeSw2wxrOEZM/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxNTM2/z/jyQAAeSwp1ZrOEZO/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2026-450",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "21.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-02T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 12,
+            "width": 10,
+            "height": 9
+          },
+          "packageWeight": {
+            "majorUnit": 4,
+            "minorUnit": 2
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "bfa154b3037dc29598051a7345d5646d"
+  },
+  "payload_sha256": "e2f2ec6f2cf29e96b2e9ec1016f731a1c0f7d59484aeee026f824d41e0245146"
+}
