@@ -1,0 +1,157 @@
+{
+  "inventory_id": "MW-2027-002",
+  "price_disclosed": "32.95",
+  "scheduled_eastern": "2027-01-04T07:00:00-05:00",
+  "publication_label": "Monday, January 4, 2027 at 7:00 a.m. Eastern",
+  "owner_instruction": "Matt approved the disclosed eBay price, starting time, buyer-paid shipping, manual Best Offer and opening sentence, and confirmed half-inch depth and blue painter\u2019s tape supporting the backing.",
+  "shipping_description": "Buyer-paid calculated USPS Ground Advantage",
+  "listing": {
+    "marketplace": "EBAY_US",
+    "sku": "MW-2027-002",
+    "product": {
+      "title": "Flemish Art Style Pyrography Floral Wood Picture Frame Sepia Portrait Diamond",
+      "description": "<div style=\"font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:760px;\"><h2 style=\"font-size:22px;line-height:1.3;margin:0 0 12px;\">Floral Pyrography Picture Frame with Sepia Portrait</h2><p>Burned-in flowers curve around a sepia portrait in this small wood frame that hangs on the diagonal. The square frame has a round glazed opening and a metal hanging loop at one corner.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Condition</h3><p>Surface scratches, small edge nicks, finish wear and a fine line near the upper corner. Small marks visible in the portrait area. The reverse has worn paper, old adhesive residue and a visible tack. Blue painter\u2019s tape supports the backing. See the close-ups and reverse photos.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Details</h3><p>Approximately 5\u00bd inches square measured along the sides and \u00bd inch deep. The backing has handwriting that appears to read \u201cHarris Scott.\u201d The maker, country of origin and sitter are unidentified.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Included</h3><p>The frame and portrait pictured.</p><h3 style=\"font-size:18px;margin:20px 0 8px;\">Packing &amp; Shipping</h3><p>The front will be shielded and the corners padded for shipment. Buyer-paid calculated USPS Ground Advantage. Returns accepted within 30 days, with return shipping paid by the buyer.</p></div>",
+      "categories": {
+        "primaryCategoryId": "73500"
+      },
+      "itemCondition": {
+        "conditionId": "3000",
+        "conditionDescription": "Surface scratches, small edge nicks, finish wear and a fine line near the upper corner. Small marks visible in the portrait area. The reverse has worn paper, old adhesive residue and a visible tack. Blue painter\u2019s tape supports the backing."
+      },
+      "aspects": [
+        {
+          "name": "Type",
+          "values": [
+            "Photo Frame"
+          ]
+        },
+        {
+          "name": "Item Height",
+          "values": [
+            "5.5 in"
+          ]
+        },
+        {
+          "name": "Item Width",
+          "values": [
+            "5.5 in"
+          ]
+        },
+        {
+          "name": "Item Length",
+          "values": [
+            "0.5 in"
+          ]
+        },
+        {
+          "name": "Material",
+          "values": [
+            "Wood"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Brown"
+          ]
+        },
+        {
+          "name": "Style",
+          "values": [
+            "Art Nouveau"
+          ]
+        },
+        {
+          "name": "Shape",
+          "values": [
+            "Square"
+          ]
+        },
+        {
+          "name": "Pattern",
+          "values": [
+            "Floral"
+          ]
+        },
+        {
+          "name": "Photo Capacity",
+          "values": [
+            "1"
+          ]
+        },
+        {
+          "name": "Mounting",
+          "values": [
+            "Wall Mounted"
+          ]
+        }
+      ],
+      "imageUrls": [
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/L9kAAeSwfXBrOE57/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/MLIAAeSwRwdrOE58/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/6u4AAeSwyydrOE59/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/ML0AAeSwUsRrOE5-/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/vAQAAeSwbI1rOE5~/$_57.JPG?set_id=8800005007",
+        "https://i.ebayimg.com/00/s/MTUzNlgxMTUy/z/mVoAAeSwFhVrOE6B/$_57.JPG?set_id=8800005007"
+      ]
+    },
+    "listingItems": {
+      "items": [
+        {
+          "sku": "MW-2027-002",
+          "itemTerms": {
+            "availability": {
+              "quantityAvailable": 1
+            },
+            "pricingTerms": {
+              "fixedPrice": "32.95"
+            }
+          }
+        }
+      ]
+    },
+    "listingTerms": {
+      "listingFormat": "FIXED_PRICE",
+      "lifecycleTerms": {
+        "listingDurationInDays": "GTC",
+        "scheduledToStartAt": "2027-01-04T12:00:00Z"
+      },
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "49684",
+        "location": "Traverse City, Michigan"
+      },
+      "bestOfferTerms": {
+        "bestOfferEnabled": true
+      },
+      "paymentTerms": {
+        "businessPolicyId": "283364957018"
+      },
+      "returnTerms": {
+        "businessPolicyId": "283364948018"
+      },
+      "fulfillmentTerms": {
+        "shippingTerms": {
+          "businessPolicy": {
+            "businessPolicyId": "283364949018"
+          }
+        },
+        "packageSpecifications": {
+          "measurementSystem": "ENGLISH",
+          "packageDimensions": {
+            "length": 10,
+            "width": 10,
+            "height": 5
+          },
+          "packageWeight": {
+            "majorUnit": 1,
+            "minorUnit": 3
+          },
+          "packageType": "PACKAGE_THICK_ENVELOPE"
+        }
+      }
+    },
+    "idempotencyKey": "af0366a67e855042b72617a023df4460"
+  },
+  "payload_sha256": "287631cf3714fc2ca7d52131ebc2fe08d7cbc94a82102e5a44b7c0b35bfb68e2"
+}
